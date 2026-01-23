@@ -2214,3 +2214,1818 @@
   - 'Wskazano jednostkę: Katedra Studiów nad Społeczeństwem i Technologią.'
   source_url: https://skos.agh.edu.pl/osoba/agata-bisping-10515.html
   source_ref: html_chunk_1
+
+- question: W jakim roku powstala Akademia Gorniczo Hutnicza w Krakowie?
+  answer: AGH zostala powolana w 1919 roku.
+  evaluation_criteria:
+  - Wspomniano rok 1919.
+  - Jasno powiedziano, ze chodzi o zalozenie AGH.
+
+- question: Kto byl pierwszym rektorem Akademii Gorniczo Hutniczej?
+  answer: Pierwszym rektorem AGH byl profesor Antoni Hoborski.
+  evaluation_criteria:
+  - Padlo nazwisko Antoni Hoborski.
+  - Stwierdzono, ze byl pierwszym rektorem.
+
+- question: Ile wydzialow funkcjonuje obecnie w AGH?
+  answer: Obecnie AGH ma 16 wydzialow.
+  evaluation_criteria:
+  - Podano liczbe wydzialow.
+  - Liczba wynosi 16.
+
+- question: Jak nazywa sie glowny kampus AGH w Krakowie?
+  answer: Glowny kampus to Miasteczko Studenckie AGH.
+  evaluation_criteria:
+  - Wskazano nazwe kampusu.
+  - Nazwa to Miasteczko Studenckie AGH.
+
+- question: Na jakiej ulicy znajduje sie rektorat AGH?
+  answer: Rektorat miesci sie przy al. Mickiewicza 30 w Krakowie.
+  evaluation_criteria:
+  - Pojawia sie adres Mickiewicza 30.
+  - Wyjasniono, ze to siedziba rektoratu.
+
+- question: Jak nazywa sie biblioteka glowna AGH i gdzie sie znajduje?
+  answer: To Biblioteka Glowna AGH przy al. Mickiewicza 30.
+  evaluation_criteria:
+  - Podano nazwe Biblioteka Glowna AGH.
+  - Wspomniano lokalizacje przy al. Mickiewicza 30.
+
+- question: Jakie kolory znajduja sie w logotypie AGH?
+  answer: Logotyp zawiera barwy zielona, czarna i czerwona.
+  evaluation_criteria:
+  - Wymieniono wszystkie trzy kolory.
+  - Kolory to zielony, czarny, czerwony.
+
+- question: Jakie miejsce zajmuje AGH w programie Inicjatywa Doskonalosci Uczelnia Badawcza?
+  answer: AGH znajduje sie w gronie 10 uczelni z tytulem Uczelnia Badawcza.
+  evaluation_criteria:
+  - Padla informacja, ze uczelnia uczestniczy w IDUB.
+  - Wspomniano o grupie 10 uczelni.
+
+- question: Jak nazywa sie znany klub studencki na miasteczku AGH i jaka pelni funkcje?
+  answer: Klub Studio to popularny klub studencki organizujacy koncerty i wydarzenia.
+  evaluation_criteria:
+  - Wskazano nazwe Klub Studio.
+  - Opisano, ze organizuje imprezy kulturalne.
+
+- question: Ktory wydzial AGH odpowiada za kierunek informatyka i jakie inne obszary obejmuje?
+  answer: Informatyke prowadzi Wydzial Informatyki, Elektroniki i Telekomunikacji obejmujacy tez elektronike i telekomunikacje.
+  evaluation_criteria:
+  - Wskazano nazwe wydzialu.
+  - Wymieniono dodatkowe dyscypliny (elektronika/telekomunikacja).
+
+- question: Jak nazywa sie festiwal naukowy organizowany przez AGH i jaki ma charakter?
+  answer: Jest to Festiwal Nauki i Techniki prezentujacy eksperymenty dla studentow i mieszkancow.
+  evaluation_criteria:
+  - Podano nazwe festiwalu.
+  - Opisano, ze prezentuje naukowe pokazy dla spolecznosci.
+
+- question: Czym zajmuje sie zespol AGH Solar Boat?
+  answer: To studencki zespol budujacy lodzie napedzane energia sloneczna i startujacy w zawodach.
+  evaluation_criteria:
+  - Wspomniano, ze to zespol studencki AGH.
+  - Opisano tworzenie lodzi solarnych i udzial w zawodach.
+
+- question: Jakie muzeum dziala przy AGH i co prezentuje?
+  answer: Muzeum AGH im. Wladyslawa Zarneckiego prezentuje historie uczelni i dorobek jej wydzialow.
+  evaluation_criteria:
+  - Padla nazwa muzeum.
+  - Wspomniano o ekspozycji historii/dorobku AGH.
+
+- question: Jak nazywa sie akademik AGH przeznaczony glownie dla doktorantow i gdzie sie znajduje?
+  answer: DS Karlik to dom studencki dla doktorantow przy ul. Buszka na miasteczku.
+  evaluation_criteria:
+  - Wskazano nazwe DS Karlik.
+  - Podano, ze stoi na miasteczku (ul. Buszka) i sluzy doktorantom.
+
+- question: Kiedy AGH obchodzi Dzien Hutnika i co symbolizuje?
+  answer: Dzien Hutnika odbywa sie 4 maja i jest swietem tradycji uczelni.
+  evaluation_criteria:
+  - Data 4 maja.
+  - Wyjasnienie, ze to swieto AGH.
+
+- question: Jak brzmi motto AGH umieszczone na herbie i w jakim jest jezyku?
+  answer: Motto to Laboremus pro Patria w jezyku lacinskim.
+  evaluation_criteria:
+  - Podano tresc mott.
+  - Wskazano, ze jest po lacinsku.
+
+- question: Ktory wydzial AGH prowadzi kierunek geodezja i kartografia i jakie specjalnosci oferuje?
+  answer: Wydzial Geologii, Geofizyki i Ochrony Srodowiska prowadzi geodezje oferujac specjalnosci geoinformatyczne.
+  evaluation_criteria:
+  - Wymieniono wydzial.
+  - Wspomniano o specjalnosciach geodezyjno-geoinformatycznych.
+
+- question: Jak nazywa sie uczelniany program wsparcia startupow w AGH i kto moze w nim uczestniczyc?
+  answer: Inkubator Innowacyjnosci AGH wspiera projekty studentow i naukowcow uczelni.
+  evaluation_criteria:
+  - Padla nazwa programu.
+  - Okreslono, ze dedykowany jest studentom i naukowcom AGH.
+
+- question: Jaka linia tramwajowa kursuje obok kampusu AGH i gdzie zwykle zmierza?
+  answer: Linia 4 przejezdza obok AGH laczac Bronowice z Nowa Huta.
+  evaluation_criteria:
+  - Wskazano numer linii.
+  - Opisano podstawowa trase (Bronowice–Nowa Huta).
+
+- question: Jak nazywa sie glowne czasopismo naukowe AGH w dziedzinach gorniczych?
+  answer: To Journal of Mining and Geoengineering wydawany przez AGH.
+  evaluation_criteria:
+  - Padla nazwa czasopisma.
+  - Wspomniano, ze wydawca jest AGH i tematyka gorniczo-geoinzynierska.
+
+- question: W jakim budynku AGH znajduje sie Aula Glowna i jakie wydarzenia sie tam odbywaja?
+  answer: Aula Glowna miesci sie w budynku A-0 i gosci uroczystosci inauguracji oraz gale.
+  evaluation_criteria:
+  - Wskazano budynek A-0.
+  - Wymieniono typowe wydarzenia (inauguracje/gale).
+
+- question: Jak nazywa sie zespol piesni i tanca AGH i jaka promuje tradycje?
+  answer: Zespol Krakus promuje polski folklor taneczny.
+  evaluation_criteria:
+  - Nazwa Krakus.
+  - Informacja o promowaniu folkloru.
+
+- question: Jakie studenckie radio dziala na AGH i gdzie nadaje?
+  answer: Radio17 nadaje z miasteczka AGH w internecie.
+  evaluation_criteria:
+  - Nazwa Radio17.
+  - Wspomniano sposob nadawania i lokalizacje.
+
+- question: Czym zajmuje sie zespol AGH Racing i jakie sa jego osiagniecia?
+  answer: AGH Racing projektuje bolidy Formula Student zdobywajac nagrody na zawodach europejskich.
+  evaluation_criteria:
+  - Padla nazwa zespolu i dziedzina (bolidy FS).
+  - Wspomniano udzial w zawodach/osiagniecia.
+
+- question: Ktory wydzial AGH prowadzi kierunek metalurgia i czym sie specjalizuje?
+  answer: Wydzial Metali Niezaleznych prowadzi metalurgie koncentrujac sie na technologii metali kolorowych.
+  evaluation_criteria:
+  - Nazwa wydzialu.
+  - Zakres specjalizacji (metale niezalezne/kolorowe).
+
+- question: Jak nazywa sie program stypendialny AGH dla wybitnych maturzystow i na czym polega?
+  answer: Diamentowy Indeks AGH nagradza laureatow konkursu indeksami i stypendiami.
+  evaluation_criteria:
+  - Nazwa programu.
+  - Streszczono forme nagrody (indeks/stypendium).
+
+- question: Jak nazywa sie osrodek sportowy AGH z basenem i jakie zajecia oferuje?
+  answer: Centrum Rozwoju Fizycznego i Sportu AGH prowadzi zajecia na basenie i w hali sportowej.
+  evaluation_criteria:
+  - Nazwa CRFiS AGH.
+  - Wspomniano basen/hala i zajecia sportowe.
+
+- question: Kto jest patronem Wydzialu Energetyki i Paliw AGH i dlaczego?
+  answer: Patronem jest prof. Stanislaw Piotrowski, pionier polskiej energetyki.
+  evaluation_criteria:
+  - Nazwisko patrona.
+  - Wzmianka o jego dorobku w energetyce.
+
+- question: Jak nazywa sie platforma e-learningowa AGH i do czego sluzy?
+  answer: UPeL, czyli Uniwersytecka Platforma e-Learningowa, obsluguje kursy online AGH.
+  evaluation_criteria:
+  - Pelna nazwa i skrot UPeL.
+  - Opis funkcji (kursy online).
+
+- question: W jakiej dzielnicy Krakowa znajduje sie kampus AGH i jakie ulice go otaczaja?
+  answer: Kampus lezy w Krowodrzy, miedzy al. Mickiewicza, Reymonta i Czarnowiejska.
+  evaluation_criteria:
+  - Wspomniano dzielnice Krowodrza.
+  - Podano przyblizone ulice graniczne.
+
+- question: Jakie glowne formy wsparcia dla studentow oferuje Biuro Karier AGH?
+  answer: Biuro Karier AGH organizuje targi pracy i konsultacje doradcze dla studentow.
+  evaluation_criteria:
+  - Wskazano Biuro Karier AGH.
+  - Wymieniono przynajmniej dwie formy wsparcia (targi, konsultacje).
+
+- question: Jakie zmiany w regulaminie studiów wyższych AGH zostały wprowadzone uchwałą nr 168/2020 Senatu AGH?
+  answer: Uchwała nr 168/2020 Senatu AGH z dnia 29 maja 2020 r. dotyczy zmiany uchwały nr 56/2019 z dnia 24 kwietnia 2019
+    r. w sprawie uchwalenia Regulaminu studiów wyższych Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie. Szczegóły
+    dotyczące konkretnych zmian nie są jednak zawarte w dostarczonym fragmencie.
+  evaluation_criteria:
+  - W odpowiedzi podano numer uchwały oraz datę jej podjęcia.
+  - Wskazano, że uchwała dotyczy zmiany wcześniejszej uchwały nr 56/2019.
+  - Zaznaczono, że szczegóły dotyczące zmian nie są zawarte w fragmencie.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_1
+- question: Jakie są główne elementy regulaminu studiów wyższych na AGH, które określają prawa i obowiązki studentów?
+  answer: Regulamin studiów wyższych na AGH określa organizację studiów oraz związane z nimi prawa i obowiązki studentów.
+    Obowiązuje on wszystkich studentów, pracowników Uczelni, w tym nauczycieli akademickich oraz inne osoby prowadzące zajęcia
+    ze studentami. W regulaminie zawarte są również definicje dotyczące efektów uczenia się, form studiów, modułów zajęć oraz
+    planów studiów.
+  evaluation_criteria:
+  - 'W odpowiedzi wymieniono główne elementy regulaminu: organizacja studiów, prawa i obowiązki studentów.'
+  - Podano, że regulamin obowiązuje wszystkich studentów i pracowników Uczelni.
+  - Wskazano na definicje dotyczące efektów uczenia się, form studiów, modułów zajęć oraz planów studiów.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_2
+- question: Jakie są różnice między profilem ogólnoakademickim a profilem praktycznym w kontekście punktów ECTS wymaganych
+    do ukończenia studiów?
+  answer: Profil ogólnoakademicki to taki, na którym ponad połowa liczby punktów ECTS wymagana do ukończenia studiów jest
+    przypisana zajęciom związanym z działalnością naukową w dyscyplinie, do której przyporządkowany jest kierunek studiów.
+    Natomiast profil praktyczny to profil, na którym ponad połowa liczby punktów ECTS jest przypisana zajęciom kształtującym
+    umiejętności praktyczne.
+  evaluation_criteria:
+  - W odpowiedzi wyjaśniono różnicę między profilem ogólnoakademickim a praktycznym.
+  - Wskazano, że w profilu ogólnoakademickim ponad połowa punktów ECTS dotyczy działalności naukowej.
+  - Wskazano, że w profilu praktycznym ponad połowa punktów ECTS dotyczy umiejętności praktycznych.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_3
+- question: Jakie są opłaty za zakwaterowanie w domach studenckich Miasteczka Studenckiego AGH dla studentów i doktorantów
+    AGH w standardzie Komfort+?
+  answer: Opłata za zakwaterowanie w domach studenckich Miasteczka Studenckiego AGH w standardzie Komfort+ dla studentów i
+    doktorantów AGH wynosi 580,00 zł miesięcznie. Dodatkowo, za każde zakwaterowanie oraz przekwaterowanie pobierana jest
+    dodatkowa opłata w wysokości 25 zł (netto).
+  evaluation_criteria:
+  - Podano wysokość opłaty miesięcznej 580,00 zł dla studentów i doktorantów AGH.
+  - Wymieniono dodatkową opłatę za zakwaterowanie i przekwaterowanie w wysokości 25 zł.
+  - Określono, że cennik obowiązuje od 1 marca 2025 roku.
+  source_url: https://www.miasteczko.agh.edu.pl/strefa-mieszkanca/cennik.html
+  source_ref: html_chunk_1
+- question: Jakie obiekty wchodzą w skład Miasteczka Studenckiego AGH i jakie są ich funkcje?
+  answer: W skład Miasteczka Studenckiego AGH wchodzą obiekty stanowiące własność Uczelni, takie jak domy studenckie oraz
+    obiekty pomocnicze i usługowe, boiska sportowe, obiekty rekreacyjne, ciągi i obiekty komunikacyjne, a także infrastruktura
+    techniczna. Ich podstawowym celem jest utrzymanie i udostępnianie miejsc do zamieszkania studentów AGH oraz innych szkół
+    wyższych w Krakowie, a także zaspokajanie potrzeb mieszkańców Miasteczka w zakresie kultury, sportu i rekreacji.
+  evaluation_criteria:
+  - 'Wymieniono obiekty wchodzące w skład Miasteczka: domy studenckie, obiekty pomocnicze, boiska sportowe, obiekty rekreacyjne,
+    ciągi komunikacyjne, infrastruktura techniczna.'
+  - 'Określono podstawowy cel działalności Miasteczka: utrzymanie i udostępnianie miejsc do zamieszkania.'
+  - Wskazano dodatkowe zadania Miasteczka związane z kulturą, sportem i rekreacją.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_1
+- question: Jakie są główne zadania Rady Miasteczka Studenckiego AGH w zakresie zarządzania Miasteczkiem?
+  answer: 'Rada Miasteczka Studenckiego AGH ma kilka kluczowych zadań, w tym: 1) wyrażanie opinii dotyczących rocznych i perspektywicznych
+    planów rzeczowo-finansowych Miasteczka, w tym planów remontowego i inwestycyjnego; 2) wyrażanie opinii dotyczących sprawozdań
+    z działalności Miasteczka; 3) wyrażanie opinii dotyczących zasad obliczania i zmiany wysokości opłat za zamieszkanie;
+    4) wyrażanie opinii dotyczącej polityki Uczelni w zakresie rozdziału miejsc w domach studenckich; 5) wyrażanie opinii
+    dotyczącej zasad polityki Uczelni w zakresie przekazania części infrastruktury Miasteczka w najem lub dzierżawę; 6) wyrażanie
+    opinii w sprawach skierowanych do zaopiniowania przez Rektora.'
+  evaluation_criteria:
+  - Wymieniono wszystkie główne zadania Rady Miasteczka Studenckiego AGH.
+  - Podano konkretne obszary, w których Rada wyraża opinie.
+  - Odpowiedź odnosi się bezpośrednio do zadań Rady opisanych w dokumencie.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_2
+- question: Jakie są kompetencje Dyrektora Miasteczka w zakresie zarządzania budynkami i urządzeniami Miasteczka?
+  answer: 'Dyrektor Miasteczka odpowiada za całość funkcjonowania Miasteczka, a w szczególności do jego kompetencji należy:
+    organizacja i nadzór nad realizacją podstawowych zadań Miasteczka, nadzór i koordynacja w zakresie funkcjonowania jednostek
+    organizacyjnych Miasteczka, przedkładanie Radzie Miasteczka Studenckiego AGH wniosków w sprawach należących do jej kompetencji,
+    wdrażanie ustaleń podejmowanych przez Radę Miasteczka oraz nadzór nad ich realizacją, a także racjonalne i zgodne z prawem
+    dysponowanie środkami finansowymi wynikającymi z budżetu Miasteczka. Dyrektor ma również uprawnienia do zawierania umów
+    najmu lub dzierżawy części budynków i urządzeń Miasteczka po uzyskaniu akceptacji Prorektora ds. Ogólnych oraz podejmowania
+    decyzji dotyczących zmiany dotychczasowego przeznaczenia lokali Miasteczka, które nie wymagają zawarcia umowy najmu lub
+    dzierżawy.'
+  evaluation_criteria:
+  - Wymieniono główne kompetencje Dyrektora Miasteczka, takie jak organizacja i nadzór nad zadaniami.
+  - Podano, że Dyrektor przedkłada wnioski Radzie Miasteczka Studenckiego AGH.
+  - Wskazano na racjonalne dysponowanie środkami finansowymi z budżetu Miasteczka.
+  - Zawarto informacje o uprawnieniach do zawierania umów najmu lub dzierżawy.
+  - Wymieniono kompetencje dotyczące zmiany przeznaczenia lokali Miasteczka.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_3
+- question: Jakie są terminy egzaminów wstępnych na kierunek Automatyka i Robotyka w rekrutacji na studia II stopnia w roku
+    akademickim 2025/2026?
+  answer: 'Terminy egzaminów wstępnych na kierunek Automatyka i Robotyka w rekrutacji na studia II stopnia w roku akademickim
+    2025/2026 to: 6 lutego o godzinie 8:00 oraz 13 lutego o godzinie 8:00.'
+  evaluation_criteria:
+  - 'W odpowiedzi podano datę pierwszego egzaminu: 6 lutego.'
+  - 'W odpowiedzi podano godzinę pierwszego egzaminu: 8:00.'
+  - 'W odpowiedzi podano datę drugiego egzaminu: 13 lutego.'
+  - 'W odpowiedzi podano godzinę drugiego egzaminu: 8:00.'
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_1
+- question: Jakie są terminy egzaminów dla kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym na rok akademicki
+    2025/2026?
+  answer: Dla kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym na rok akademicki 2025/2026 egzaminy odbędą
+    się w dniach 6 lutego o godzinie 10:00 oraz 13 lutego o godzinie 10:00.
+  evaluation_criteria:
+  - 'W odpowiedzi podano dwa terminy egzaminów: 6 lutego oraz 13 lutego.'
+  - 'Wskazano godzinę egzaminów: 10:00.'
+  - Określono, że egzamin dotyczy kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym.
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_2
+- question: Jakie są wymagania dotyczące potwierdzenia tożsamości w systemie e-Rekrutacja na AGH?
+  answer: Potwierdzenie tożsamości w systemie e-Rekrutacja za pomocą aplikacji mobilnej mObywatel jest obowiązkowe. Aplikacja
+    mObywatel automatycznie wypełnia i potwierdza większość wymaganych danych osobowych w systemie e-Rekrutacja, a także umożliwia
+    logowanie do systemu.
+  evaluation_criteria:
+  - W odpowiedzi wskazano, że potwierdzenie tożsamości jest obowiązkowe.
+  - Wymieniono aplikację mObywatel jako narzędzie do potwierdzenia tożsamości.
+  - Podano, że mObywatel automatycznie wypełnia dane osobowe w systemie e-Rekrutacja.
+  - Zaznaczono, że mObywatel umożliwia logowanie do systemu.
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_3
+- question: Jakie są kroki, które należy podjąć, aby wziąć udział w rekrutacji na studia I stopnia w AGH?
+  answer: 'Aby wziąć udział w rekrutacji na studia I stopnia w AGH, należy wykonać następujące kroki: 1. Zarejestrować się
+    na stronie systemu e-Rekrutacja. 2. Potwierdzić swoją tożsamość przy użyciu aplikacji mObywatel, posiadając polski dowód
+    osobisty. 3. Wprowadzić pozostałe dane poprzez formularz rejestracyjny. 4. W zakładce ''Wykształcenie średnie'' wprowadzić
+    informacje o ukończonej szkole średniej i świadectwie dojrzałości. 5. W zakładce ''Oceny'' wprowadzić wyniki matury oraz,
+    jeśli posiadasz, wyniki egzaminów zawodowych. 6. Jeśli posiadasz, załączyć zaświadczenie o posiadanym tytule laureata
+    lub finalisty olimpiady lub zaświadczenie potwierdzające osiągnięcia sportowe/dodatkowe.'
+  evaluation_criteria:
+  - 'Wymieniono wszystkie kroki rekrutacji: rejestracja, potwierdzenie tożsamości, wprowadzenie danych, wprowadzenie wyników
+    matury, załączenie dodatkowych dokumentów.'
+  - Podano konkretne wymagania dotyczące potwierdzenia tożsamości (aplikacja mObywatel, polski dowód osobisty).
+  - Wskazano, że wprowadzenie wyników matury jest obowiązkowe oraz możliwość załączenia dodatkowych osiągnięć.
+  source_url: https://rekrutacja.agh.edu.pl/#kalendarz-rekrutacji-ii-stopien
+  source_ref: html_chunk_1
+- question: Jakie dokumenty są wymagane do dokonania wpisu na studia w AGH, jeśli kandydat ma ukończone 18 lat?
+  answer: 'Aby dokonać wpisu na studia w AGH, kandydat musi dostarczyć wydrukowane podanie na studia oraz kartę wpisu, które
+    należy podpisać. Dodatkowo, wymagane dokumenty to: świadectwo dojrzałości, dyplom zawodowy (formuła 2019) lub dyplom potwierdzający
+    kwalifikacje zawodowe (formuła 2017), jeśli kandydat je posiada, oraz zaświadczenie o tytule laureata lub finalisty, jeśli
+    kandydat je posiada. Przy wpisie należy również okazać dokument tożsamości.'
+  evaluation_criteria:
+  - 'Wymieniono wszystkie wymagane dokumenty: podanie, karta wpisu, świadectwo dojrzałości, dyplom zawodowy, zaświadczenie
+    o tytule laureata/finalisty.'
+  - Podano, że dokumenty muszą być podpisane przez kandydata.
+  - Wskazano konieczność okazania dokumentu tożsamości przy wpisie.
+  source_url: https://rekrutacja.agh.edu.pl/#kalendarz-rekrutacji-ii-stopien
+  source_ref: html_chunk_2
+- question: Jakie dokumenty musi złożyć kandydat na studia z wykształceniem zagranicznym w systemie e-Rekrutacja, aby przeliczyć
+    oceny na polską skalę?
+  answer: 'Kandydat na studia z wykształceniem zagranicznym musi złożyć w systemie e-Rekrutacja elektroniczne kopie następujących
+    dokumentów: 1) zalegalizowanego lub opatrzonego apostille świadectwa dojrzałości lub innego dokumentu uzyskanego za granicą,
+    2) suplementu lub innego oficjalnego dokumentu obejmującego przedmioty zaliczone w szkole średniej wraz z uzyskanymi ocenami,
+    jeżeli nie są wskazane na świadectwie, 3) dokumentu przedstawiającego obowiązującą skalę ocen, jeżeli nie jest ona wskazana
+    na świadectwie, 4) dokumentu poświadczającego wynik egzaminu zewnętrznego kwalifikującego na studia, 5) tłumaczenia na
+    język polski dokumentów, sporządzonego przez uprawnioną osobę lub instytucję.'
+  evaluation_criteria:
+  - 'Wymieniono pięć wymaganych dokumentów: świadectwo dojrzałości, suplement, dokument przedstawiający skalę ocen, dokument
+    poświadczający wynik egzaminu, tłumaczenie na język polski.'
+  - Określono, że dokumenty muszą być złożone w systemie e-Rekrutacja.
+  - Wskazano, że dokumenty muszą być zalegalizowane lub opatrzone apostille, jeśli dotyczy to świadectwa dojrzałości.
+  source_url: https://rekrutacja.agh.edu.pl/#kalendarz-rekrutacji-ii-stopien
+  source_ref: html_chunk_3
+- question: Jakie zmiany wprowadzono do Regulaminu Pracy AGH w latach 2020-2025?
+  answer: 'W latach 2020-2025 do Regulaminu Pracy AGH wprowadzono następujące zmiany: Zarządzenie nr 19/2020 Rektora AGH z
+    dnia 7 kwietnia 2020 r., Zarządzenie nr 95/2020 Rektora AGH z dnia 27 listopada 2020 r., Zarządzenie nr 53/2023 Rektora
+    AGH z dnia 15 września 2023 r., Zarządzenie nr 44/2024 Rektora AGH z dnia 12 września 2024 r., Zarządzenie nr 76/2024
+    Rektora AGH z dnia 13 grudnia 2024 r., Zarządzenie nr 44/2025 Rektora AGH z dnia 25 sierpnia 2025 r. oraz Zarządzenie
+    nr 51/2025 Rektora AGH z dnia 16 września 2025 r.'
+  evaluation_criteria:
+  - Wymieniono wszystkie zmiany wprowadzone w latach 2020-2025.
+  - Podano daty oraz numery zarządzeń dotyczących zmian.
+  - Wskazano, że zmiany dotyczą Regulaminu Pracy AGH.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_1
+- question: Jakie są główne działy regulaminu pracy AGH i jakie tematy obejmują?
+  answer: 'Regulamin pracy AGH składa się z pięciu głównych działów: 1) Postanowienia ogólne, 2) Prawa i obowiązki pracodawcy
+    oraz pracownika, 3) Czas pracy, 4) Wypłata wynagrodzenia za pracę, 5) Dyscyplina pracy. Dział I zawiera ogólne postanowienia,
+    Dział II opisuje prawa i obowiązki zarówno pracodawcy, jak i pracowników, Dział III dotyczy czasu pracy, Dział IV reguluje
+    kwestie wypłaty wynagrodzenia, a Dział V odnosi się do dyscypliny pracy.'
+  evaluation_criteria:
+  - Wymieniono pięć głównych działów regulaminu pracy AGH.
+  - Określono, że Dział I dotyczy postanowień ogólnych.
+  - Określono, że Dział II dotyczy praw i obowiązków pracodawcy oraz pracowników.
+  - Określono, że Dział III dotyczy czasu pracy.
+  - Określono, że Dział IV reguluje wypłatę wynagrodzenia.
+  - Określono, że Dział V odnosi się do dyscypliny pracy.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_2
+- question: Jakie są prawa i obowiązki pracodawcy w zakresie bezpieczeństwa i higieny pracy oraz ochrony przeciwpożarowej
+    w AGH?
+  answer: Prawa i obowiązki pracodawcy w zakresie bezpieczeństwa i higieny pracy oraz ochrony przeciwpożarowej w AGH są opisane
+    w Rozdziale I, który obejmuje paragrafy 82-84. Niestety, szczegółowe informacje na ten temat nie są zawarte w dostarczonym
+    fragmencie dokumentu.
+  evaluation_criteria:
+  - W odpowiedzi wskazano, że prawa i obowiązki pracodawcy są opisane w Rozdziale I.
+  - Wymieniono odpowiednie paragrafy (82-84) dotyczące tego tematu.
+  - Podano, że szczegółowe informacje nie są zawarte w fragmencie.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_3
+- question: Jakie są cele systemu kontroli wjazdu na teren AGH?
+  answer: Celem systemu kontroli wjazdu na teren AGH jest uporządkowanie wewnętrznego ruchu pieszo-jezdnego oraz poprawa bezpieczeństwa
+    na terenie uczelni.
+  evaluation_criteria:
+  - W odpowiedzi wskazano cel uporządkowania ruchu pieszo-jezdnego.
+  - W odpowiedzi wskazano cel poprawy bezpieczeństwa na terenie uczelni.
+  - Odpowiedź jest oparta na bezpośrednim fragmencie dokumentu.
+  source_url: https://www.agh.edu.pl/o-agh/dokumenty/inne/system-kontroli-wjazdu-na-teren-agh
+  source_ref: html_chunk_1
+- question: Jakie są główne cele kształcenia na kierunku Metalurgia na AGH i jakie umiejętności mają być rozwijane u studentów?
+  answer: Główne cele kształcenia na kierunku Metalurgia na AGH obejmują przygotowanie magistrów inżynierów do przeprowadzenia
+    kompleksowej dekarbonizacji oraz transformacji energetycznej hutnictwa żelaza i stali. Program studiów ma na celu rozwijanie
+    wiedzy i umiejętności z zakresu klasycznych i zaawansowanych technologii wytwarzania żelaza, stali i innych stopów metali,
+    co pozwoli na łatwe znalezienie zatrudnienia w krajowym oraz europejskim i światowym przemyśle metalurgicznym.
+  evaluation_criteria:
+  - W odpowiedzi wskazano na cel kształcenia w zakresie dekarbonizacji i transformacji energetycznej.
+  - Wymieniono umiejętności związane z klasycznymi i zaawansowanymi technologiami wytwarzania metali.
+  - Podano, że program studiów odpowiada na potrzeby rynku pracy w przemyśle metalurgicznym.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_3
+- question: Jakie są możliwości zatrudnienia dla absolwentów kierunku Metalurgia na AGH oraz jakie wskaźniki zatrudnienia
+    są związane z tym kierunkiem?
+  answer: Absolwenci kierunku Metalurgia na AGH mają możliwość pracy w przemyśle metalurgicznym oraz branżach pokrewnych.
+    Obecnie w Polsce działa kilkanaście dużych i kilkadziesiąt mniejszych firm metalurgicznych, w których zatrudnionych jest
+    około 100 tys. pracowników. Z analizy raportów rocznych Centrum Karier AGH wynika, że kierunek Metalurgia posiada jeden
+    z najwyższych wskaźników zatrudnienia w pracy o profilu zgodnym z kierunkiem kształcenia, z ponad 90% absolwentów pracujących
+    w zawodach zgodnych lub częściowo zgodnych z wykształceniem, przy czym 75% z nich podjęło pracę przed obroną.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono możliwości zatrudnienia w przemyśle metalurgicznym oraz branżach pokrewnych.
+  - Podano liczbę zatrudnionych pracowników w branży metalurgicznej w Polsce (około 100 tys.).
+  - Wskazano, że ponad 90% absolwentów kierunku Metalurgia znajduje pracę zgodną z wykształceniem.
+  - Zawarto informację, że 75% zatrudnionych absolwentów podjęło pracę przed obroną.
+  - Odpowiedź odnosi się do analizy raportów rocznych Centrum Karier AGH.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_5
+- question: Jakie są wymagania dotyczące kompetencji kandydatów ubiegających się o przyjęcie na studia drugiego stopnia na
+    kierunku Metalurgia?
+  answer: 'Kandydat ubiegający się o przyjęcie na studia drugiego stopnia na kierunku Metalurgia musi posiadać tytuł inżyniera
+    oraz kompetencje obejmujące: wiedzę z zakresu matematyki, fizyki i chemii, umożliwiającą zrozumienie podstaw metalurgii
+    oraz formułowanie i rozwiązywanie prostych zadań projektowych; wiedzę i umiejętności z zakresu chemii fizycznej, mechaniki
+    i techniki cieplnej, umożliwiające pomiar, analizę, symulację i projektowanie prostych procesów metalurgicznych; wiedzę
+    z zakresu metalurgii wydobywczej, umożliwiającą analizę i projektowanie wybranych linii technologicznych produkcji stali;
+    umiejętności wykorzystania metod analitycznych, symulacyjnych i eksperymentalnych do formułowania i rozwiązywania zadań
+    inżynierskich; oraz umiejętności w zakresie interpretacji, prezentacji i dokumentacji wyników eksperymentu oraz wyników
+    zadania projektowego.'
+  evaluation_criteria:
+  - Wymieniono tytuł inżyniera jako wymagany warunek.
+  - Podano pięć obszarów wiedzy i umiejętności wymaganych od kandydata.
+  - 'Wymieniono konkretne dziedziny wiedzy: matematyka, fizyka, chemia, chemia fizyczna, mechanika, technika cieplna, metalurgia
+    wydobywcza.'
+  - Zawarto informacje o umiejętnościach analitycznych, symulacyjnych i eksperymentalnych.
+  - Wskazano na umiejętności interpretacji i dokumentacji wyników.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_6
+- question: Jakie są główne cele i priorytety w zakresie kształcenia na kierunku Mikroelektronika w Technice i Medycynie na
+    AGH, oraz jakie działania są planowane w celu ich realizacji?
+  answer: 'Główne cele i priorytety w zakresie kształcenia na kierunku Mikroelektronika w Technice i Medycynie na AGH obejmują
+    zapewnienie wysokiej jakości procesu kształcenia, co jest zgodne z Misją AGH oraz Strategią Rozwoju AGH. Planowane działania
+    w celu realizacji tych celów to: wprowadzanie przedmiotów prowadzonych w językach obcych, w szczególności angielskim,
+    oraz tworzenie kierunków studiów prowadzonych w językach obcych. Dodatkowo, utworzenie tego kierunku jest elementem strategii
+    rozwoju wydziału Elektrotechniki, Automatyki i Inżynierii Biomedycznej na lata 2013-2016, która zakłada rozbudowę oferty
+    dydaktycznej i wzrost umiędzynarodowienia kształcenia.'
+  evaluation_criteria:
+  - W odpowiedzi wskazano na wysoką jakość procesu kształcenia jako cel AGH.
+  - Wymieniono planowane działania, takie jak wprowadzanie przedmiotów w językach obcych.
+  - Podano, że utworzenie kierunku jest częścią strategii rozwoju wydziału na lata 2013-2016.
+  - Zaznaczono znaczenie umiędzynarodowienia kształcenia w kontekście rozwoju wydziału.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-mwt-iii-s
+  source_ref: pdf_page_3
+- question: W jaki sposób program studiów na kierunku związanym z mikroelektroniką odpowiada na potrzeby społeczno-gospodarcze?
+  answer: Program studiów na kierunku związanym z mikroelektroniką jest dostosowywany do aktualnych i przyszłych potrzeb społeczno-gospodarczych
+    poprzez współpracę z przemysłem. W trakcie seminariów i spotkań z przedstawicielami przemysłu prowadzone są rozmowy na
+    temat oczekiwań dotyczących absolwentów oraz planu studiów. Dzięki tym działaniom program dobrze wkomponowuje się w kierunki
+    rozwoju elektroniki na świecie i odpowiada na zapotrzebowanie rynku pracy.
+  evaluation_criteria:
+  - W odpowiedzi wskazano na współpracę z przemysłem jako kluczowy element dostosowywania programu studiów.
+  - Wymieniono, że prowadzone są seminaria i spotkania z przedstawicielami przemysłu.
+  - Podano, że program odpowiada na aktualne zapotrzebowanie rynku pracy.
+  - Zaznaczono, że program wkomponowuje się w kierunki rozwoju elektroniki na świecie.
+  - Wskazano na rozmowy dotyczące oczekiwań wobec absolwentów oraz planu studiów.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-mwt-iii-s
+  source_ref: pdf_page_4
+- question: Jakie umiejętności praktyczne zdobywają absolwenci kierunku Mikroelektronika w Technice i Medycynie oraz jakie
+    są ich możliwości zatrudnienia?
+  answer: Absolwenci kierunku Mikroelektronika w Technice i Medycynie zdobywają praktyczne umiejętności inżynierskie, które
+    pozwalają im na rozwiązywanie współczesnych problemów technologicznych związanych z mikroelektroniką i najnowszymi technologiami
+    półprzewodnikowymi. Dzięki temu są w stanie efektywnie wykorzystywać najnowsze techniki i technologie w zakresie użytkowania
+    i projektowania systemów mikroelektronicznych. Możliwości zatrudnienia obejmują różnorodne obszary związane z mikroelektroniką,
+    zarówno w przemyśle technologicznym, jak i medycznym.
+  evaluation_criteria:
+  - W odpowiedzi wskazano, że absolwenci zdobywają praktyczne umiejętności inżynierskie.
+  - Wymieniono, że umiejętności te dotyczą rozwiązywania problemów technologicznych w mikroelektronice.
+  - Podano, że absolwenci mogą efektywnie wykorzystywać techniki i technologie w projektowaniu systemów mikroelektronicznych.
+  - Zawarto informacje o możliwościach zatrudnienia w przemyśle technologicznym i medycznym.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-mwt-iii-s
+  source_ref: pdf_page_5
+- question: Jakie kierunki studiów magisterskich inżynierskich II stopnia są oferowane na Wydziale Inżynierii Lądowej i Gospodarki
+    Zasobami w roku akademickim 2025/2026?
+  answer: 'Na Wydziale Inżynierii Lądowej i Gospodarki Zasobami w roku akademickim 2025/2026 oferowane są następujące kierunki
+    studiów magisterskich inżynierskich II stopnia: Budownictwo, Inżynieria Bezpieczeństwa, Inżynieria Górnicza, Inżynieria
+    i Zarządzanie Procesami Przemysłowymi, Inżynieria Kształtowania Środowiska, Raw Materials Value Chain oraz Rewitalizacja
+    Terenów Zdegradowanych.'
+  evaluation_criteria:
+  - 'Wymieniono wszystkie kierunki studiów: Budownictwo, Inżynieria Bezpieczeństwa, Inżynieria Górnicza, Inżynieria i Zarządzanie
+    Procesami Przemysłowymi, Inżynieria Kształtowania Środowiska, Raw Materials Value Chain, Rewitalizacja Terenów Zdegradowanych.'
+  - Podano, że studia są magisterskie inżynierskie II stopnia.
+  - Określono, że studia są stacjonarne.
+  source_url: https://sylabusy.agh.edu.pl/pl/1/2/21/1/5/2
+  source_ref: html_chunk_1
+- question: Jakie zarządzenie reguluje zasady pobierania opłat na studiach wyższych w AGH?
+  answer: Zasady pobierania opłat na studiach wyższych w Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie regulowane
+    są przez Zarządzenie Nr 29/2019 Rektora AGH z dnia 8 lipca 2019 r.
+  evaluation_criteria:
+  - 'W odpowiedzi podano numer zarządzenia: 29/2019.'
+  - 'Wskazano datę zarządzenia: 8 lipca 2019 r.'
+  - 'Wymieniono instytucję: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.'
+  source_url: https://www.cok.agh.edu.pl/oplaty/zasady-pobierania-oplat
+  source_ref: html_chunk_1
+- question: Jakie wartości i cele przyświecają Akademii Górniczo-Hutniczej w Krakowie od jej powstania?
+  answer: Akademia Górniczo-Hutnicza w Krakowie od swojego powstania w 1919 roku kładzie duży nacisk na wartości takie jak
+    wolność w dążeniu do prawdy, wewnętrzna uczciwość oraz dyscyplina myślenia. Uczelnia służy społeczeństwu, nauce, kulturze
+    i gospodarce poprzez kształcenie studentów, prowadzenie badań naukowych oraz rozwijanie kadry naukowej. Akademia wspiera
+    również nawyk samokształcenia, krytycyzm i samodzielność myślenia, a jej celem jest wychowanie studentów na ludzi mądrych
+    i prawych, którzy będą budować Ojczyznę, kierując się odpowiedzialnością zawodową i obywatelską.
+  evaluation_criteria:
+  - 'W odpowiedzi wymieniono wartości: wolność w dążeniu do prawdy, wewnętrzna uczciwość, dyscyplina myślenia.'
+  - 'Podano cele Akademii: kształcenie studentów, prowadzenie badań naukowych, rozwijanie kadry naukowej.'
+  - Wskazano na wspieranie samokształcenia, krytycyzmu i samodzielności myślenia.
+  - Zawarto informację o wychowaniu studentów na ludzi mądrych i prawych.
+  - W odpowiedzi odniesiono się do odpowiedzialności zawodowej i obywatelskiej jako kluczowych wartości.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/akty_prawne/Statut_AGH_29_01_2025.pdf
+  source_ref: pdf_page_2
+- question: Jakie tematy są poruszane w Statucie AGH, według spisu treści?
+  answer: 'Statut AGH porusza następujące tematy: postanowienia ogólne, organy uczelni, funkcje i stanowiska kierownicze,
+    struktura organizacyjna, sprawy pracownicze, kształcenie, sprawy studenckie i doktoranckie, mienie i gospodarka finansowa,
+    przepisy porządkowe dotyczące odbywania zgromadzeń, tradycje Akademii Górniczo-Hutniczej oraz sześć załączników dotyczących
+    wyborów, zasad przeprowadzania konkursów, wykazu stanowisk dyplomowanych bibliotekarzy, przepisów porządkowych dotyczących
+    organizowania zgromadzeń, godła oraz przepisów przejściowych.'
+  evaluation_criteria:
+  - Wymieniono wszystkie główne tematy z spisu treści Statutu AGH.
+  - Podano konkretne nazwy sekcji, takie jak 'Organy Uczelni' i 'Kształcenie, sprawy studenckie i doktoranckie'.
+  - Zidentyfikowano sześć załączników oraz ich ogólną tematykę.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/akty_prawne/Statut_AGH_29_01_2025.pdf
+  source_ref: pdf_page_3
+- question: Jakie są podstawowe zadania Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie?
+  answer: 'Podstawowe zadania Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie obejmują: prowadzenie kształcenia
+    na studiach wyższych, prowadzenie kształcenia na studiach podyplomowych lub innych formach kształcenia, prowadzenie działalności
+    naukowej i świadczenie usług badawczych, transfer wiedzy i technologii do gospodarki, prowadzenie kształcenia doktorantów,
+    kształcenie i promowanie kadr Uczelni, stwarzanie osobom ze szczególnymi potrzebami warunków do pełnego udziału w procesie
+    przyjmowania na Uczelnię, kształceniu i prowadzeniu działalności naukowej, wychowywanie studentów w poczuciu odpowiedzialności
+    za państwo polskie i tradycję narodową, stwarzanie warunków do rozwoju kultury fizycznej studentów, upowszechnianie i
+    pomnażanie osiągnięć nauki i kultury oraz działania na rzecz społeczności lokalnych i regionalnych.'
+  evaluation_criteria:
+  - Wymieniono wszystkie podstawowe zadania Uczelni, jak prowadzenie kształcenia na studiach wyższych i podyplomowych.
+  - Wskazano na działalność naukową i świadczenie usług badawczych.
+  - Podano informacje o transferze wiedzy i technologii do gospodarki.
+  - Zawarto informacje o kształceniu doktorantów oraz promowaniu kadr Uczelni.
+  - Wymieniono działania na rzecz osób ze szczególnymi potrzebami oraz wychowywanie studentów w poczuciu odpowiedzialności.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/akty_prawne/Statut_AGH_29_01_2025.pdf
+  source_ref: pdf_page_4
+- question: Jakie są cele wytycznych dotyczących wykorzystania sztucznej inteligencji w procesie kształcenia na AGH?
+  answer: Celem wytycznych jest określenie zasad promujących standardy i dobre praktyki w używaniu sztucznej inteligencji
+    (AI) w procesie kształcenia na AGH. Wytyczne mają wspierać rozwój kluczowych kompetencji, takich jak samodzielność, rzetelność
+    oraz krytyczne myślenie. Dodatkowo, mają przyczynić się do tworzenia środowiska akademickiego, w którym AI wspiera naukę
+    i rozwój, zachowując etyczne standardy oraz troskę o jakość relacji między uczestnikami procesu kształcenia.
+  evaluation_criteria:
+  - W odpowiedzi podano cel wytycznych dotyczących AI.
+  - Wymieniono kluczowe kompetencje, które mają być rozwijane.
+  - Wskazano na znaczenie etycznych standardów w kontekście AI.
+  source_url: https://www.agh.edu.pl/home/ckim/aktualnosci_i_wydarzenia/2025/0204/Wytyczne_GenAI_dla_AGH.pdf
+  source_ref: pdf_page_1
+- question: Jakie są zalecenia dla studentów dotyczące korzystania z narzędzi AI w kontekście nauki i odpowiedzialności za
+    generowane treści?
+  answer: 'Zalecenia dla studentów dotyczące korzystania z narzędzi AI obejmują: 1) Poznawanie narzędzi AI i aktywne uczenie
+    się ich funkcjonalności, co jest niezbędne do osiągnięcia pełnej sprawności i bezpieczeństwa użycia. 2) Branie odpowiedzialności
+    za wygenerowane treści i ich weryfikacja, ponieważ to student podpisuje się pod treścią i odpowiada za jej poprawność.
+    3) Zachowanie transparentności w wykorzystaniu AI, co oznacza wyraźne zaznaczenie korzystania z narzędzi generatywnych.
+    4) Stosowanie się do ograniczeń wyznaczonych przez prowadzących zajęcia, co może obejmować samodzielne przygotowanie treści.
+    5) Korzystanie z AI w celu rozwijania umiejętności, ale z zachowaniem równowagi i samodzielności w nauce, aby nie utracić
+    zdolności radzenia sobie bez narzędzi AI.'
+  evaluation_criteria:
+  - Wymieniono pięć kluczowych zaleceń dla studentów.
+  - Podano konkretne aspekty odpowiedzialności za generowane treści.
+  - Zaznaczono znaczenie transparentności w korzystaniu z AI.
+  - Wskazano na konieczność samodzielnego przygotowania treści.
+  - Podkreślono potrzebę zachowania równowagi w korzystaniu z narzędzi AI.
+  source_url: https://www.agh.edu.pl/home/ckim/aktualnosci_i_wydarzenia/2025/0204/Wytyczne_GenAI_dla_AGH.pdf
+  source_ref: pdf_page_2
+- question: Jakie są zalecenia dotyczące weryfikacji wiedzy i umiejętności studentów w kontekście korzystania z AI na AGH?
+  answer: Zaleca się ograniczenie weryfikacji wiedzy i umiejętności na podstawie treści generowanych w domu, takich jak raporty
+    czy sprawozdania, na rzecz metod, które wspierają autentyczne zaangażowanie i są niezależne od korzystania z AI. Do takich
+    metod należą egzaminy i zaliczenia ustne, prezentacje na żywo, prace wymagające dokumentacji procesu, projekty zespołowe
+    oraz dyskusje w trakcie zajęć. Należy również zdecydować, które zadania wymagają zachowania niezależności od AI, a które
+    mogą być bezpiecznie zlecane AI.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono metody weryfikacji wiedzy i umiejętności, takie jak egzaminy ustne i prezentacje na żywo.
+  - Podano, że należy ograniczyć weryfikację treści generowanych w domu.
+  - Wskazano na konieczność decyzji dotyczącej zadań, które mogą być zlecane AI.
+  source_url: https://www.agh.edu.pl/home/ckim/aktualnosci_i_wydarzenia/2025/0204/Wytyczne_GenAI_dla_AGH.pdf
+  source_ref: pdf_page_3
+- question: Jakie są główne atuty programu grupowego ubezpieczenia zdrowotnego Allianz Opieka Zdrowotna dla pracowników?
+  answer: Główne atuty programu grupowego ubezpieczenia zdrowotnego Allianz Opieka Zdrowotna obejmują korzyści opracowane
+    przez specjalistów, które mają przynieść wymierne korzyści dla pracowników. Szczegóły proponowanych rozwiązań można znaleźć
+    na kolejnych stronach dokumentu, a w razie pytań można porozmawiać z opiekunem, który będzie obsługiwał ubezpieczenie.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono, że program przynosi wymierne korzyści dla pracowników.
+  - Wskazano, że szczegóły programu są dostępne na kolejnych stronach dokumentu.
+  - Podano, że opiekun będzie obsługiwał ubezpieczenie po jego wykupieniu.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/pracownicy/ALIANZ/opieka_medyczna_2025_04/Oferta.pdf
+  source_ref: pdf_page_1
+- question: Jakie są warunki przystąpienia do Pakietu Indywidualnego w programie zdrowotnym Allianz dla pracowników AGH?
+  answer: Aby przystąpić do Pakietu Indywidualnego w programie zdrowotnym Allianz, pracownik musi mieć ukończone 18 lat i
+    nie może mieć więcej niż 69 lat.
+  evaluation_criteria:
+  - W odpowiedzi podano minimalny wiek 18 lat.
+  - W odpowiedzi podano maksymalny wiek 69 lat.
+  - Wskazano, że dotyczy to pracowników AGH.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/pracownicy/ALIANZ/opieka_medyczna_2025_04/Oferta.pdf
+  source_ref: pdf_page_2
+- question: Jakie są warunki zmiany wariantu i formy ubezpieczenia w Allianz Opieka Zdrowotna?
+  answer: Pracownik może zmienić wariant i formę ubezpieczenia w Allianz Opieka Zdrowotna za zgodą pracodawcy w każdym momencie
+    trwania umowy ubezpieczenia. Kolejna zmiana może być wprowadzona już po upływie 6 miesięcy od ostatniej zmiany. Zmiany
+    można dokonać samodzielnie w serwisie Mój Allianz lub w formie papierowego wniosku.
+  evaluation_criteria:
+  - W odpowiedzi podano, że zmiana wariantu i formy ubezpieczenia wymaga zgody pracodawcy.
+  - Wskazano, że kolejną zmianę można wprowadzić po 6 miesiącach od ostatniej zmiany.
+  - Podano, że zmiany można dokonać w serwisie Mój Allianz lub w formie papierowego wniosku.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/pracownicy/ALIANZ/opieka_medyczna_2025_04/Oferta.pdf
+  source_ref: pdf_page_3
+- question: Jakie działania podejmuje AGH w kontekście społecznej odpowiedzialności w trudnym okresie, takim jak pandemia
+    COVID-19?
+  answer: W trudnym okresie pandemii COVID-19, AGH starała się pomagać różnym grupom społecznym, zarówno w obrębie uczelni,
+    jak i poza nią. Mobilizacja w tym czasie była bardzo duża, co pokazuje zaangażowanie społeczności AGH w działania na rzecz
+    społecznej odpowiedzialności (CSR).
+  evaluation_criteria:
+  - W odpowiedzi wskazano na pomoc różnym grupom społecznym.
+  - Podano, że działania miały miejsce zarówno w obrębie uczelni, jak i poza nią.
+  - Wspomniano o dużej mobilizacji społeczności AGH w trudnym okresie.
+  - Zidentyfikowano działania jako przykład zastosowania CSR w praktyce.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/inne/Raport_PL_2019-2020.pdf
+  source_ref: pdf_page_2
+- question: Jakie działania podejmuje AGH na rzecz ochrony środowiska w latach 2019-2020?
+  answer: 'AGH podejmuje szereg działań na rzecz ochrony środowiska, w tym: badania dotyczące kosztów uzdatniania i utylizacji
+    odpadów, granty inwestycyjne realizowane w 2019 i 2020 roku oraz projekty inwestycyjne na rzecz odnawialnych źródeł energii.
+    Dodatkowo, uczelnia analizuje koszty zapobiegania szkodom i zarządzania ochroną środowiska, całkowite zużycie energii
+    pochodzącej ze źródeł odnawialnych, rodzaje stosowanych paliw, wielkość redukcji zużycia energii uzyskaną dzięki programom
+    ochrony środowiska, wydatki na ochronę środowiska, emisję gazów cieplarnianych (w tym CO2), liczbę zużytych ryz papieru,
+    wielkość zużycia wody oraz generowanych odpadów.'
+  evaluation_criteria:
+  - Wymieniono działania dotyczące kosztów uzdatniania i utylizacji odpadów.
+  - Podano informacje o grantach inwestycyjnych z lat 2019 i 2020.
+  - Wskazano na analizę całkowitego zużycia energii ze źródeł odnawialnych.
+  - Zawarto informacje o wydatkach na ochronę środowiska.
+  - Wymieniono emisję gazów cieplarnianych jako jeden z badanych obszarów.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/inne/Raport_PL_2019-2020.pdf
+  source_ref: pdf_page_4
+- question: Jakie zasady dotyczące społecznej odpowiedzialności uczelni zostały określone w Deklaracji Społecznej Odpowiedzialności
+    Uczelni, którą podpisała AGH w 2019 roku?
+  answer: 'Deklaracja Społecznej Odpowiedzialności Uczelni, podpisana przez AGH w 2019 roku, zawiera 12 zasad dotyczących
+    funkcjonowania uczelni. Wśród nich wyróżniają się: 1) pielęgnowanie wartości akademickich zapisanych w ''Kodeksie Etyki
+    Pracownika Naukowego'', takich jak sumienność, obiektywizm, niezależność, otwartość i przejrzystość; 2) kształtowanie
+    społecznych i obywatelskich postaw przyszłych elit, sprzyjających budowaniu wspólnoty, kreatywności, otwartości oraz komunikacji,
+    a także wrażliwości społecznej i kultury pracy; 3) upowszechnianie idei równości, różnorodności, tolerancji oraz respektowanie
+    i ochrona praw człowieka w odniesieniu do całej społeczności akademickiej i jej otoczenia; 4) poszerzanie programów nauczania
+    o zagadnienia z zakresu etyki, społecznej odpowiedzialności biznesu, zrównoważonego rozwoju i innowacji społecznych.'
+  evaluation_criteria:
+  - W odpowiedzi wymieniono zasady dotyczące społecznej odpowiedzialności uczelni.
+  - Podano konkretne zasady, takie jak pielęgnowanie wartości akademickich i kształtowanie postaw społecznych.
+  - Wskazano na znaczenie równości, różnorodności i ochrony praw człowieka.
+  - Odpowiedź odnosi się do Deklaracji Społecznej Odpowiedzialności Uczelni podpisanej przez AGH w 2019 roku.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/inne/Raport_PL_2019-2020.pdf
+  source_ref: pdf_page_7
+- question: Jakie są warunki przyznawania nagród Rektora dla nauczycieli akademickich na AGH?
+  answer: Nagrody Rektora mogą otrzymać tylko nauczyciele akademiccy zatrudnieni w AGH na podstawie stosunku pracy przez pełny
+    rok kalendarzowy, za który przyznana jest nagroda. Dodatkowo, nagrody mogą być przyznawane nauczycielom, dla których AGH
+    jest podstawowym miejscem pracy lub jedynym pracodawcą spośród podmiotów wymienionych w art. 7 ust. 1 ustawy z dnia 20
+    lipca 2018 r. – Prawo o szkolnictwie wyższym i nauce, którzy złożyli deklarację uprawianej dyscypliny naukowej oraz oświadczenie
+    o zaliczeniu do liczby N.
+  evaluation_criteria:
+  - W odpowiedzi podano, że nagrody mogą otrzymać tylko nauczyciele akademiccy zatrudnieni w AGH.
+  - Wskazano, że nagroda przysługuje tylko za pełny rok kalendarzowy.
+  - Wymieniono, że AGH musi być podstawowym miejscem pracy lub jedynym pracodawcą.
+  - Podano, że nauczyciele muszą złożyć deklarację uprawianej dyscypliny naukowej oraz oświadczenie o zaliczeniu do liczby
+    N.
+  source_url: https://www.idub.agh.edu.pl/home/idub/dokumenty/dzialanie_7/2025/Nagrody_Rektora.pdf
+  source_ref: pdf_page_1
+- question: Jakie osiągnięcia mogą być podstawą do przyznania nagrody Rektora AGH?
+  answer: Rektor AGH przyznaje nagrody za osiągnięcia naukowe, dydaktyczne, organizacyjne oraz za całokształt dorobku obejmującego
+    te osiągnięcia. Osiągnięcia naukowe obejmują m.in. publikacje mające istotny wpływ na stan wiedzy, prace konstrukcyjne
+    i technologiczne, osiągnięcia będące podstawą uzyskania tytułu profesora lub stopnia doktora habilitowanego oraz wyróżnione
+    rozprawy doktorskie. Osiągnięcia dydaktyczne dotyczą m.in. wdrażania nowoczesnych metod kształcenia, opracowania nowych
+    kierunków studiów, wydania skryptów oraz prowadzenia międzynarodowych programów dydaktycznych. Osiągnięcia organizacyjne
+    dotyczą wkładu w rozwój uczelni, poprawy jakości badań i kształcenia oraz współpracy z otoczeniem społeczno-gospodarczym.
+  evaluation_criteria:
+  - 'Wymieniono cztery kategorie osiągnięć: naukowe, dydaktyczne, organizacyjne oraz całokształt dorobku.'
+  - Podano konkretne przykłady osiągnięć naukowych, takich jak publikacje i patenty.
+  - Wymieniono przykłady osiągnięć dydaktycznych, takie jak wdrażanie nowoczesnych metod kształcenia i opracowanie nowych
+    kierunków studiów.
+  - Wskazano na znaczenie osiągnięć organizacyjnych dla rozwoju uczelni oraz poprawy jakości badań i kształcenia.
+  - Odpowiedź jest oparta na konkretnych zapisach z dokumentu, bez dodawania informacji spoza fragmentu.
+  source_url: https://www.idub.agh.edu.pl/home/idub/dokumenty/dzialanie_7/2025/Nagrody_Rektora.pdf
+  source_ref: pdf_page_2
+- question: Jakie są warunki przyznania nagrody indywidualnej I stopnia w AGH?
+  answer: Nagroda indywidualna I stopnia w AGH może wynosić do czterokrotności minimalnej stawki wynagrodzenia zasadniczego
+    profesora, ale nie mniej niż 60% tej kwoty. Wysokość nagrody ustala się na podstawie minimalnej stawki wynagrodzenia określonej
+    przez ministra na podstawie przepisów prawa obowiązujących w dniu 31 grudnia roku poprzedzającego przyznanie nagrody.
+  evaluation_criteria:
+  - W odpowiedzi podano maksymalną wysokość nagrody indywidualnej I stopnia (do czterokrotności stawki).
+  - Wskazano minimalną wysokość nagrody indywidualnej I stopnia (nie mniej niż 60% kwoty).
+  - Wymieniono podstawę prawną ustalania wysokości nagrody (rozporządzenie ministra).
+  - Określono, że wysokość nagrody ustala się na podstawie przepisów obowiązujących 31 grudnia roku poprzedzającego przyznanie
+    nagrody.
+  source_url: https://www.idub.agh.edu.pl/home/idub/dokumenty/dzialanie_7/2025/Nagrody_Rektora.pdf
+  source_ref: pdf_page_3
+- question: Jakie szkolenie ukończyła Małgorzata Barbara Pietrzykowska i w jakim wymiarze godzin?
+  answer: Małgorzata Barbara Pietrzykowska ukończyła szkolenie 'Auditing energetyczny w budownictwie na potrzeby termomodernizacji
+    oraz certyfikacji budynków' w wymiarze 16 godzin.
+  evaluation_criteria:
+  - 'W odpowiedzi podano nazwę szkolenia: ''Auditing energetyczny w budownictwie na potrzeby termomodernizacji oraz certyfikacji
+    budynków''.'
+  - 'Wskazano wymiar godzin szkolenia: 16 godzin.'
+  - 'Podano imię i nazwisko osoby, która ukończyła szkolenie: Małgorzata Barbara Pietrzykowska.'
+  source_url: https://szkolenia.agh.edu.pl/home/szkolenia/Dokumenty/Certyfikat_szkolenia.pdf
+  source_ref: pdf_page_1
+- question: Jakie są warunki skorzystania z możliwości przyjęcia na studia w AGH z pominięciem postępowania kwalifikacyjnego
+    w rekrutacji na rok akademicki 2027/2028?
+  answer: Aby skorzystać z możliwości przyjęcia na pierwszy rok studiów pierwszego stopnia lub jednolitych studiów magisterskich
+    w AGH z pominięciem postępowania kwalifikacyjnego, kandydat musi dokonać rejestracji w systemie e-Rekrutacja oraz przedstawić
+    zaświadczenie stwierdzające uzyskanie tytułu laureata lub finalisty z danej olimpiady albo laureata konkursu ogólnopolskiego.
+    Te dokumenty muszą być dostarczone do dnia zakończenia rejestracji kandydatów na studia w danym cyklu rekrutacyjnym.
+  evaluation_criteria:
+  - W odpowiedzi podano, że kandydat musi dokonać rejestracji w systemie e-Rekrutacja.
+  - Wymieniono konieczność przedstawienia zaświadczenia o uzyskaniu tytułu laureata lub finalisty.
+  - Określono termin dostarczenia dokumentów jako dzień zakończenia rejestracji kandydatów.
+  source_url: https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/06/31_05_2023_61_uchwala-ws-olimpiad-2027.pdf
+  source_ref: pdf_page_1
+- question: Jakie są warunki przyjęcia na kierunki studiów pierwszego stopnia lub jednolitych magisterskich w AGH w roku akademickim
+    2027/2028 dla laureatów olimpiad?
+  answer: W rekrutacji na rok akademicki 2027/2028 na kierunki studiów pierwszego stopnia lub jednolitych magisterskich w
+    AGH przyjmowani będą z pominięciem postępowania kwalifikacyjnego prowadzonego w oparciu o wyniki z egzaminu maturalnego
+    laureaci i finaliści olimpiad przedmiotowych stopnia centralnego, laureaci i finaliści olimpiad zwalniających z egzaminu
+    maturalnego z danego przedmiotu, laureaci i finaliści olimpiad związanych z wybranym obszarem kształcenia zawodowego oraz
+    laureaci konkursów interdyscyplinarnych, przedmiotowych, z przedmiotów dodatkowych lub tematycznych, a także laureaci
+    konkursu innego niż wymienione.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono laureatów olimpiad przedmiotowych stopnia centralnego.
+  - Wskazano na zwolnienie z egzaminu maturalnego dla laureatów i finalistów olimpiad.
+  - Zawarto informacje o laureatach konkursów związanych z kształceniem zawodowym.
+  - Wymieniono różne kategorie olimpiad i konkursów, które zwalniają z postępowania kwalifikacyjnego.
+  - Podano, że uchwała wchodzi w życie z dniem podjęcia.
+  source_url: https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/06/31_05_2023_61_uchwala-ws-olimpiad-2027.pdf
+  source_ref: pdf_page_2
+- question: Jakie kierunki studiów na AGH w roku akademickim 2027/2028 przyjmują laureatów stopnia centralnego Ogólnopolskiej
+    Olimpiady 'O Diamentowy Indeks AGH' oraz laureatów i finalistów Ogólnopolskiej Olimpiady Wiedzy Elektrycznej i Elektronicznej?
+  answer: 'W roku akademickim 2027/2028 na AGH przyjmowani będą na pierwszy rok studiów laureaci stopnia centralnego Ogólnopolskiej
+    Olimpiady ''O Diamentowy Indeks AGH'' oraz laureaci i finaliści stopnia centralnego Ogólnopolskiej Olimpiady Wiedzy Elektrycznej
+    i Elektronicznej na następujące kierunki studiów: Automatyka i Robotyka, Elektronika, Elektronika i Telekomunikacja, Elektrotechnika,
+    Mikroelektronika w Technice i Medycynie, Technologie Przemysłu 4.0, Informatyka i Ekonometria, Computer Science, Cyberbezpieczeństwo,
+    Informatyka, Informatyka i Systemy Inteligentne, Informatyka Stosowana, Informatyka Techniczna, Inżynieria Obliczeniowa,
+    Nowoczesne Technologie w Kryminalistyce oraz Teleinformatyka.'
+  evaluation_criteria:
+  - Wymieniono wszystkie kierunki studiów, które przyjmują laureatów olimpiad.
+  - Podano pełne nazwy kierunków studiów.
+  - Zidentyfikowano dwa rodzaje olimpiad, które są podstawą do rekrutacji.
+  source_url: https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/06/31_05_2023_61_uchwala-ws-olimpiad-2027.pdf
+  source_ref: pdf_page_3
+- question: Jakie osiągnięcia sportowe uprawniają do uzyskania dodatkowych punktów w rekrutacji na AGH i ile punktów można
+    za nie otrzymać?
+  answer: 'Kandydaci na studia I i II stopnia mogą uzyskać dodatkowe punkty za następujące osiągnięcia sportowe: klasa mistrzowska/mistrzowska
+    międzynarodowa – 300 punktów, pierwsza klasa sportowa – 150 punktów, druga klasa sportowa – 100 punktów. Osiągnięcia te
+    muszą dotyczyć dyscyplin sportowych wymienionych na liście, takich jak np. piłka nożna, judo, czy kolarstwo górskie.'
+  evaluation_criteria:
+  - 'Wymieniono trzy klasy sportowe: mistrzowska, pierwsza i druga.'
+  - 'Podano konkretne liczby punktów: 300, 150, 100.'
+  - Wskazano, że osiągnięcia muszą dotyczyć dyscyplin sportowych z określonej listy.
+  source_url: https://rekrutacja.agh.edu.pl/punkty-dodatkowe/
+  source_ref: html_chunk_1
+- question: Jakie są warunki skorzystania z uprawnień do uzyskania punktów dodatkowych w rekrutacji na AGH?
+  answer: Aby skorzystać z uprawnień do uzyskania punktów dodatkowych w rekrutacji na AGH, należy dokonać rejestracji w systemie
+    e-Rekrutacja oraz przedstawić zaświadczenie poświadczające osiągnięcie lub aktywność w okresie przeznaczonym na składanie
+    deklaracji przystąpienia do kwalifikacji na studia w danym cyklu rekrutacyjnym.
+  evaluation_criteria:
+  - W odpowiedzi podano, że konieczna jest rejestracja w systemie e-Rekrutacja.
+  - Wymieniono konieczność przedstawienia zaświadczenia poświadczającego osiągnięcie lub aktywność.
+  - Wskazano, że zaświadczenie musi być dostarczone w określonym okresie składania deklaracji.
+  source_url: https://rekrutacja.agh.edu.pl/punkty-dodatkowe/
+  source_ref: html_chunk_2
+- question: Jakie są zasady dotyczące badań lekarskich dla studentów I roku na AGH?
+  answer: Badania lekarskie dla studentów I roku na AGH można zrealizować nieodpłatnie w wybranych przychodniach, na podstawie
+    skierowania otrzymanego z Centrum Rekrutacji AGH. Szczegóły dotyczące przychodni dostępne są na stronie http://www.bhp.agh.edu.pl/kandydaci/wykaz-przychodni/.
+    W pozostałych Poradniach Medycyny Pracy badania te mogą być wykonane, ale odpłatnie. Uzyskane zaświadczenie o braku przeciwwskazań
+    zdrowotnych do podjęcia studiów należy dostarczyć do Dziekanatu Wydziału prowadzącego dany kierunek.
+  evaluation_criteria:
+  - W odpowiedzi wskazano, że badania lekarskie są realizowane na podstawie skierowania z Centrum Rekrutacji AGH.
+  - Podano, że badania są nieodpłatne w wybranych przychodniach oraz odpłatne w pozostałych.
+  - Wymieniono konieczność dostarczenia zaświadczenia do Dziekanatu Wydziału.
+  source_url: https://rekrutacja.agh.edu.pl/punkty-dodatkowe/
+  source_ref: html_chunk_3
+- question: Kiedy została dodana informacja o przebudowie i remoncie DS7 Zaścianek?
+  answer: Informacja o przebudowie i remoncie DS7 Zaścianek została dodana 4 listopada 2025 roku.
+  evaluation_criteria:
+  - 'Podano dokładną datę dodania informacji: 04.11.2025'
+  - 'Wskazano, że dotyczy to konkretnego obiektu: DS7 Zaścianek'
+  - Odpowiedź jest zgodna z treścią fragmentu dokumentu
+  source_url: https://www.miasteczko.agh.edu.pl/news/385/58/Informacja-o-przebudowie-i-remoncie-DS7-Zascianek.html
+  source_ref: html_chunk_1
+- question: Jakie umiejętności i wiedzę zdobędą absolwenci kierunku Recykling i Metalurgia na AGH, aby odpowiadać na potrzeby
+    rynku pracy?
+  answer: Absolwenci kierunku Recykling i Metalurgia na AGH zdobędą wiedzę i umiejętności w obszarach takich jak matematyka,
+    fizyka, chemia oraz technologie inżynierskie. Będą potrafili projektować, optymalizować i kierować procesami technologicznymi.
+    Dodatkowo, będą zdolni do samodzielnego rozwiązywania problemów inżynierskich oraz krytycznej oceny nowych technologii.
+    Kluczowe znaczenie ma także rozwój kompetencji interpersonalnych, takich jak praca zespołowa, organizowanie i koordynowanie
+    interdyscyplinarnych projektów oraz umiejętność komunikacji z uwzględnieniem aspektów technicznych.
+  evaluation_criteria:
+  - 'Wymieniono obszary wiedzy: matematyka, fizyka, chemia, technologie inżynierskie.'
+  - Podano umiejętności związane z projektowaniem, optymalizacją i kierowaniem procesami technologicznymi.
+  - Wskazano zdolność do samodzielnego rozwiązywania problemów inżynierskich.
+  - Zawarto informacje o kompetencjach interpersonalnych, takich jak praca zespołowa i koordynowanie projektów.
+  - Podano znaczenie krytycznej oceny nowych technologii.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-rcm-ii-n-14
+  source_ref: pdf_page_3
+- question: Jakie umiejętności i kompetencje zdobędą absolwenci kierunku Recykling i Metalurgia na AGH?
+  answer: Absolwenci kierunku Recykling i Metalurgia na AGH zdobędą wiedzę teoretyczną oraz praktyczne umiejętności z zakresu
+    nowoczesnych technologii odzysku surowców oraz procesów metalurgicznych. Cele kształcenia obejmują rozwijanie kompetencji
+    technicznych w zakresie pirometalurgii, hydrometalurgii, elektrometalurgii oraz nowoczesnych metod recyklingu metali.
+    Będą przygotowani do samodzielnego projektowania i kierowania procesami technologicznymi, optymalizacji instalacji przemysłowych
+    oraz wdrażania innowacyjnych technologii. Program studiów zapewnia również rozwój umiejętności miękkich, takich jak praca
+    zespołowa, zarządzanie projektami oraz efektywna komunikacja w środowisku zawodowym.
+  evaluation_criteria:
+  - 'Wymieniono umiejętności techniczne: pirometalurgia, hydrometalurgia, elektrometalurgia.'
+  - Podano, że absolwenci będą przygotowani do projektowania i kierowania procesami technologicznymi.
+  - Zawarto informacje o umiejętnościach miękkich, takich jak praca zespołowa i zarządzanie projektami.
+  - Wskazano na rozwój umiejętności w zakresie nowoczesnych metod recyklingu metali.
+  - Podano, że program studiów odpowiada na potrzeby rynku pracy.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-rcm-ii-n-14
+  source_ref: pdf_page_5
+- question: Jakie są zasady odbywania praktyk zawodowych na Wydziale Metali Nieżelaznych oraz jakie są wymagania dotyczące
+    ich organizacji?
+  answer: Praktyki zawodowe na I stopniu kształcenia na Wydziale Metali Nieżelaznych trwają obowiązkowo 4 tygodnie i są przewidziane
+    na 6 semestrze. Zaleca się, aby praktyki odbywały się w okresie wolnym od zajęć dydaktycznych. Opiekun praktyk, powołany
+    przez Dziekana, organizuje miejsca praktyk w zakładach przemysłowych. Student ma również możliwość samodzielnego znalezienia
+    miejsca praktyki, które musi być zatwierdzone przez opiekuna. Praktyki mogą być realizowane w krajowych i zagranicznych
+    zakładach, instytucjach publicznych i niepublicznych związanych z kierunkiem studiów. Pomiędzy zakładem pracy a wydziałem
+    podpisywane jest porozumienie, a student przedstawia opiekunowi plan praktyki, który wymaga akceptacji kierownictwa zakładu.
+    Po zakończeniu praktyki student musi przedstawić sprawozdanie, na podstawie którego praktyka jest zaliczana.
+  evaluation_criteria:
+  - W odpowiedzi podano, że praktyki trwają 4 tygodnie.
+  - Wskazano, że praktyki są przewidziane na 6 semestrze.
+  - Zalecenie dotyczące odbywania praktyk w okresie wolnym od zajęć dydaktycznych zostało uwzględnione.
+  - Opiekun praktyk jest powoływany przez Dziekana i organizuje miejsca praktyk.
+  - Podano, że student może samodzielnie znaleźć miejsce praktyki, które musi być zatwierdzone.
+  - Wymieniono konieczność przedstawienia sprawozdania po zakończeniu praktyki.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-rcm-ii-n-14
+  source_ref: pdf_page_6
+
+- question: W jakim roku powstala Akademia Gorniczo Hutnicza w Krakowie?
+  answer: AGH zostala powolana w 1919 roku.
+  evaluation_criteria:
+  - Wspomniano rok 1919.
+  - Jasno powiedziano, ze chodzi o zalozenie AGH.
+
+- question: Kto byl pierwszym rektorem Akademii Gorniczo Hutniczej?
+  answer: Pierwszym rektorem AGH byl profesor Antoni Hoborski.
+  evaluation_criteria:
+  - Padlo nazwisko Antoni Hoborski.
+  - Stwierdzono, ze byl pierwszym rektorem.
+
+- question: Ile wydzialow funkcjonuje obecnie w AGH?
+  answer: Obecnie AGH ma 16 wydzialow.
+  evaluation_criteria:
+  - Podano liczbe wydzialow.
+  - Liczba wynosi 16.
+
+- question: Jak nazywa sie glowny kampus AGH w Krakowie?
+  answer: Glowny kampus to Miasteczko Studenckie AGH.
+  evaluation_criteria:
+  - Wskazano nazwe kampusu.
+  - Nazwa to Miasteczko Studenckie AGH.
+
+- question: Na jakiej ulicy znajduje sie rektorat AGH?
+  answer: Rektorat miesci sie przy al. Mickiewicza 30 w Krakowie.
+  evaluation_criteria:
+  - Pojawia sie adres Mickiewicza 30.
+  - Wyjasniono, ze to siedziba rektoratu.
+
+- question: Jak nazywa sie biblioteka glowna AGH i gdzie sie znajduje?
+  answer: To Biblioteka Glowna AGH przy al. Mickiewicza 30.
+  evaluation_criteria:
+  - Podano nazwe Biblioteka Glowna AGH.
+  - Wspomniano lokalizacje przy al. Mickiewicza 30.
+
+- question: Jakie kolory znajduja sie w logotypie AGH?
+  answer: Logotyp zawiera barwy zielona, czarna i czerwona.
+  evaluation_criteria:
+  - Wymieniono wszystkie trzy kolory.
+  - Kolory to zielony, czarny, czerwony.
+
+- question: Jakie miejsce zajmuje AGH w programie Inicjatywa Doskonalosci Uczelnia Badawcza?
+  answer: AGH znajduje sie w gronie 10 uczelni z tytulem Uczelnia Badawcza.
+  evaluation_criteria:
+  - Padla informacja, ze uczelnia uczestniczy w IDUB.
+  - Wspomniano o grupie 10 uczelni.
+
+- question: Jak nazywa sie znany klub studencki na miasteczku AGH i jaka pelni funkcje?
+  answer: Klub Studio to popularny klub studencki organizujacy koncerty i wydarzenia.
+  evaluation_criteria:
+  - Wskazano nazwe Klub Studio.
+  - Opisano, ze organizuje imprezy kulturalne.
+
+- question: Ktory wydzial AGH odpowiada za kierunek informatyka i jakie inne obszary obejmuje?
+  answer: Informatyke prowadzi Wydzial Informatyki, Elektroniki i Telekomunikacji obejmujacy tez elektronike i telekomunikacje.
+  evaluation_criteria:
+  - Wskazano nazwe wydzialu.
+  - Wymieniono dodatkowe dyscypliny (elektronika/telekomunikacja).
+
+- question: Jak nazywa sie festiwal naukowy organizowany przez AGH i jaki ma charakter?
+  answer: Jest to Festiwal Nauki i Techniki prezentujacy eksperymenty dla studentow i mieszkancow.
+  evaluation_criteria:
+  - Podano nazwe festiwalu.
+  - Opisano, ze prezentuje naukowe pokazy dla spolecznosci.
+
+- question: Czym zajmuje sie zespol AGH Solar Boat?
+  answer: To studencki zespol budujacy lodzie napedzane energia sloneczna i startujacy w zawodach.
+  evaluation_criteria:
+  - Wspomniano, ze to zespol studencki AGH.
+  - Opisano tworzenie lodzi solarnych i udzial w zawodach.
+
+- question: Jakie muzeum dziala przy AGH i co prezentuje?
+  answer: Muzeum AGH im. Wladyslawa Zarneckiego prezentuje historie uczelni i dorobek jej wydzialow.
+  evaluation_criteria:
+  - Padla nazwa muzeum.
+  - Wspomniano o ekspozycji historii/dorobku AGH.
+
+- question: Jak nazywa sie akademik AGH przeznaczony glownie dla doktorantow i gdzie sie znajduje?
+  answer: DS Karlik to dom studencki dla doktorantow przy ul. Buszka na miasteczku.
+  evaluation_criteria:
+  - Wskazano nazwe DS Karlik.
+  - Podano, ze stoi na miasteczku (ul. Buszka) i sluzy doktorantom.
+
+- question: Kiedy AGH obchodzi Dzien Hutnika i co symbolizuje?
+  answer: Dzien Hutnika odbywa sie 4 maja i jest swietem tradycji uczelni.
+  evaluation_criteria:
+  - Data 4 maja.
+  - Wyjasnienie, ze to swieto AGH.
+
+- question: Jak brzmi motto AGH umieszczone na herbie i w jakim jest jezyku?
+  answer: Motto to Laboremus pro Patria w jezyku lacinskim.
+  evaluation_criteria:
+  - Podano tresc mott.
+  - Wskazano, ze jest po lacinsku.
+
+- question: Ktory wydzial AGH prowadzi kierunek geodezja i kartografia i jakie specjalnosci oferuje?
+  answer: Wydzial Geologii, Geofizyki i Ochrony Srodowiska prowadzi geodezje oferujac specjalnosci geoinformatyczne.
+  evaluation_criteria:
+  - Wymieniono wydzial.
+  - Wspomniano o specjalnosciach geodezyjno-geoinformatycznych.
+
+- question: Jak nazywa sie uczelniany program wsparcia startupow w AGH i kto moze w nim uczestniczyc?
+  answer: Inkubator Innowacyjnosci AGH wspiera projekty studentow i naukowcow uczelni.
+  evaluation_criteria:
+  - Padla nazwa programu.
+  - Okreslono, ze dedykowany jest studentom i naukowcom AGH.
+
+- question: Jaka linia tramwajowa kursuje obok kampusu AGH i gdzie zwykle zmierza?
+  answer: Linia 4 przejezdza obok AGH laczac Bronowice z Nowa Huta.
+  evaluation_criteria:
+  - Wskazano numer linii.
+  - Opisano podstawowa trase (Bronowice–Nowa Huta).
+
+- question: Jak nazywa sie glowne czasopismo naukowe AGH w dziedzinach gorniczych?
+  answer: To Journal of Mining and Geoengineering wydawany przez AGH.
+  evaluation_criteria:
+  - Padla nazwa czasopisma.
+  - Wspomniano, ze wydawca jest AGH i tematyka gorniczo-geoinzynierska.
+
+- question: W jakim budynku AGH znajduje sie Aula Glowna i jakie wydarzenia sie tam odbywaja?
+  answer: Aula Glowna miesci sie w budynku A-0 i gosci uroczystosci inauguracji oraz gale.
+  evaluation_criteria:
+  - Wskazano budynek A-0.
+  - Wymieniono typowe wydarzenia (inauguracje/gale).
+
+- question: Jak nazywa sie zespol piesni i tanca AGH i jaka promuje tradycje?
+  answer: Zespol Krakus promuje polski folklor taneczny.
+  evaluation_criteria:
+  - Nazwa Krakus.
+  - Informacja o promowaniu folkloru.
+
+- question: Jakie studenckie radio dziala na AGH i gdzie nadaje?
+  answer: Radio17 nadaje z miasteczka AGH w internecie.
+  evaluation_criteria:
+  - Nazwa Radio17.
+  - Wspomniano sposob nadawania i lokalizacje.
+
+- question: Czym zajmuje sie zespol AGH Racing i jakie sa jego osiagniecia?
+  answer: AGH Racing projektuje bolidy Formula Student zdobywajac nagrody na zawodach europejskich.
+  evaluation_criteria:
+  - Padla nazwa zespolu i dziedzina (bolidy FS).
+  - Wspomniano udzial w zawodach/osiagniecia.
+
+- question: Ktory wydzial AGH prowadzi kierunek metalurgia i czym sie specjalizuje?
+  answer: Wydzial Metali Niezaleznych prowadzi metalurgie koncentrujac sie na technologii metali kolorowych.
+  evaluation_criteria:
+  - Nazwa wydzialu.
+  - Zakres specjalizacji (metale niezalezne/kolorowe).
+
+- question: Jak nazywa sie program stypendialny AGH dla wybitnych maturzystow i na czym polega?
+  answer: Diamentowy Indeks AGH nagradza laureatow konkursu indeksami i stypendiami.
+  evaluation_criteria:
+  - Nazwa programu.
+  - Streszczono forme nagrody (indeks/stypendium).
+
+- question: Jak nazywa sie osrodek sportowy AGH z basenem i jakie zajecia oferuje?
+  answer: Centrum Rozwoju Fizycznego i Sportu AGH prowadzi zajecia na basenie i w hali sportowej.
+  evaluation_criteria:
+  - Nazwa CRFiS AGH.
+  - Wspomniano basen/hala i zajecia sportowe.
+
+- question: Kto jest patronem Wydzialu Energetyki i Paliw AGH i dlaczego?
+  answer: Patronem jest prof. Stanislaw Piotrowski, pionier polskiej energetyki.
+  evaluation_criteria:
+  - Nazwisko patrona.
+  - Wzmianka o jego dorobku w energetyce.
+
+- question: Jak nazywa sie platforma e-learningowa AGH i do czego sluzy?
+  answer: UPeL, czyli Uniwersytecka Platforma e-Learningowa, obsluguje kursy online AGH.
+  evaluation_criteria:
+  - Pelna nazwa i skrot UPeL.
+  - Opis funkcji (kursy online).
+
+- question: W jakiej dzielnicy Krakowa znajduje sie kampus AGH i jakie ulice go otaczaja?
+  answer: Kampus lezy w Krowodrzy, miedzy al. Mickiewicza, Reymonta i Czarnowiejska.
+  evaluation_criteria:
+  - Wspomniano dzielnice Krowodrza.
+  - Podano przyblizone ulice graniczne.
+
+- question: Jakie glowne formy wsparcia dla studentow oferuje Biuro Karier AGH?
+  answer: Biuro Karier AGH organizuje targi pracy i konsultacje doradcze dla studentow.
+  evaluation_criteria:
+  - Wskazano Biuro Karier AGH.
+  - Wymieniono przynajmniej dwie formy wsparcia (targi, konsultacje).
+- question: Jakie jest stanowisko dr inż. Joanny Barniak w Akademii Górniczo-Hutniczej?
+  answer: Dr inż. Joanna Barniak jest adiunktem w Katedrze Geologii Ogólnej i Geoturystyki na Wydziale Geologii, Geofizyki
+    i Ochrony Środowiska Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie.
+  evaluation_criteria:
+  - W odpowiedzi podano pełne imię i nazwisko dr inż. Joanny Barniak.
+  - Wskazano, że Joanna Barniak jest adiunktem.
+  - 'Podano nazwę jednostki: Katedra Geologii Ogólnej i Geoturystyki.'
+  - 'Wymieniono wydział: Wydział Geologii, Geofizyki i Ochrony Środowiska.'
+  - 'Zawarto pełną nazwę uczelni: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.'
+  source_url: https://skos.agh.edu.pl/osoba/joanna-barniak-7380.html
+  source_ref: html_chunk_1
+- question: Jakie jest stanowisko Danuty Cygal w Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie?
+  answer: Danuta Cygal jest pracownikiem gospodarczym w Pionie Spraw Studenckich, w Dziale Domów Studenckich, w Domu Studenckim
+    Nr 1 - 'OLIMP'.
+  evaluation_criteria:
+  - W odpowiedzi podano pełne imię i nazwisko pracownika.
+  - Wskazano jednostkę, w której pracuje Danuta Cygal.
+  - Określono stanowisko Danuty Cygal.
+  - Wymieniono dział, w którym pracuje.
+  - Podano nazwę domu studenckiego, w którym pracuje.
+  source_url: https://skos.agh.edu.pl/osoba/danuta-cygal-10178.html
+  source_ref: html_chunk_1
+- question: Jakie jest główne miejsce pracy dr hab. inż. Antoniego Cieśli oraz na jakim wydziale pracuje?
+  answer: Główne miejsce pracy dr hab. inż. Antoniego Cieśli to Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie,
+    a pracuje na Wydziale Elektrotechniki, Automatyki, Informatyki i Inżynierii Biomedycznej.
+  evaluation_criteria:
+  - 'W odpowiedzi podano nazwę uczelni: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.'
+  - 'Wymieniono wydział: Wydział Elektrotechniki, Automatyki, Informatyki i Inżynierii Biomedycznej.'
+  - 'Podano pełne imię i nazwisko pracownika: dr hab. inż. Antoni Cieśla.'
+  source_url: https://skos.agh.edu.pl/osoba/antoni-ciesla-480.html
+  source_ref: html_chunk_1
+- question: Jakie jest główne miejsce pracy Adama Ciślaka oraz jego status?
+  answer: Adam Ciślak pracuje w Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie, na Wydziale Fizyki i Informatyki
+    Stosowanej, w Zespole Obsługi Dydaktyki. Jego status to emeryt.
+  evaluation_criteria:
+  - Wskazano główne miejsce pracy Adama Ciślaka jako Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.
+  - 'Podano nazwę wydziału, w którym pracuje Adam Ciślak: Wydział Fizyki i Informatyki Stosowanej.'
+  - 'Wymieniono zespół, w którym Adam Ciślak pracuje: Zespół Obsługi Dydaktyki.'
+  - Określono status Adama Ciślaka jako emeryt.
+  source_url: https://skos.agh.edu.pl/osoba/adam-cislak-502.html
+  source_ref: html_chunk_1
+- question: Kto jest kierownikiem Katedry Technologii Informacyjnych i Mediów na AGH?
+  answer: Kierownikiem Katedry Technologii Informacyjnych i Mediów jest dr hab. Grzegorz Ptaszek.
+  evaluation_criteria:
+  - W odpowiedzi podano imię i nazwisko kierownika.
+  - Wskazano tytuł naukowy kierownika.
+  - Odpowiedź odnosi się bezpośrednio do fragmentu dokumentu.
+  source_url: https://skos.agh.edu.pl/jednostka/akademia-gorniczo-hutnicza-im-stanislawa-staszica-w-krakowie/wydzial-humanistyczny/katedra-technologii-informacyjnych-i-mediow-121.html
+  source_ref: html_chunk_1
+- question: Jakie są dane kontaktowe mgr Anagha Raghavendrachar Bidarahalli z Akademii Górniczo-Hutniczej?
+  answer: 'Dane kontaktowe mgr Anagha Raghavendrachar Bidarahalli to: telefon +48 12 617 52 50 oraz e-mail, który wymaga włączenia
+    JavaScript, aby go zobaczyć.'
+  evaluation_criteria:
+  - 'Podano pełne imię i nazwisko pracownika: mgr Anagha Raghavendrachar Bidarahalli.'
+  - 'Wskazano numer telefonu: +48 12 617 52 50.'
+  - Zaznaczono, że e-mail wymaga włączenia JavaScript, aby go zobaczyć.
+  source_url: https://skos.agh.edu.pl/osoba/anagha-raghavendrachar-bidarahalli-10888.html
+  source_ref: html_chunk_1
+- question: Jakie jest główne miejsce pracy mgr Agaty Bisping?
+  answer: Główne miejsce pracy mgr Agaty Bisping to Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, Wydział
+    Humanistyczny, Katedra Studiów nad Społeczeństwem i Technologią.
+  evaluation_criteria:
+  - 'W odpowiedzi podano pełną nazwę uczelni: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.'
+  - 'Wymieniono wydział: Wydział Humanistyczny.'
+  - 'Wskazano jednostkę: Katedra Studiów nad Społeczeństwem i Technologią.'
+  source_url: https://skos.agh.edu.pl/osoba/agata-bisping-10515.html
+  source_ref: html_chunk_1
+
+- question: "Jakie są ogólne warunki i zasady rekrutacji na studia pierwszego i drugiego stopnia w Akademii Górniczo-Hutniczej?"
+  answer: "Rekrutacja na studia I i II stopnia w Akademii Górniczo-Hutniczej jest prowadzona na podstawie uchwał Senatu AGH, zgodnie z określonymi zasadami, w tym poprzez system e-Rekrutacja. Kandydaci nie mogą deklarować kierunku, na którym już studiują lub który ukończyli na tym samym wydziale i stopniu. Na studia pierwszego stopnia podstawą kwalifikacji jest świadectwo dojrzałości oraz wynik wskaźnika rekrutacji (WR) obliczony z wyników matury z matematyki i innych przedmiotów oraz ewentualnych punktów dodatkowych za osiągnięcia. Minimalny próg WR to 300 punktów. Laureaci i finaliści olimpiad centralnych mają specjalne uprawnienia po potwierdzeniu statusu. Na studia drugiego stopnia podstawą kwalifikacji jest dyplom ukończenia studiów pierwszego stopnia/ jednolitych magisterskich oraz obliczony wskaźnik rekrutacji na podstawie egzaminu wstępnego i średniej ocen ze studiów, gdzie wagi składników są określone dla danego kierunku. W przypadku kandydatów ze świadectwami zagranicznymi wyniki są odpowiednio przeliczane, również matura IB i EB są uznawane i przeliczane na potrzeby wskaźnika rekrutacji. Dodatkowe warunki specyficzne dla kierunków (np. wymagane przedmioty maturalne, dodatkowe wymagania ECTS) określają odpowiednie uchwały i tabele dostępne w dokumentach rekrutacyjnych."
+  evaluation_criteria:
+    - "Wskazano, że rekrutacja jest prowadzona przez Centrum Rekrutacji AGH i oparta na uchwałach Senatu AGH."
+    - "Opisano ograniczenie dotyczące deklarowania kierunków takich samych jak obecnie studiowane."
+    - "Wyjaśniono podstawę przyjęcia na studia pierwszego stopnia (świadectwo dojrzałości i wskaźnik WR)."
+    - "Podano sposób obliczania wskaźnika rekrutacji WR z podaniem składników (matematyka, P1, P2, punkty dodatkowe)."
+    - "Podano minimalny próg punktowy dopuszczający na studia I stopnia."
+    - "Zawarto informacje o uprawnieniach laureatów i finalistów olimpiad."
+    - "Opisano podstawę przyjęcia na studia drugiego stopnia (dyplom ukończenia studiów)."
+    - "Wskazano kryteria wskaźnika rekrutacji dla studiów II stopnia (egzamin wstępny, średnia ocen i wagi)."
+    - "Zawarto informację o przeliczaniu zagranicznych świadectw (IB/EB) w procesie rekrutacyjnym."
+  source_url: "https://rekrutacja.agh.edu.pl/warunki-rekrutacji/"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie domy studenckie znajduaja sie na miasteczku AGH?"
+  answer: "Na stronie Miasteczka Studenckiego AGH jako domy studenckie wymieniono: DS1 Olimp (ul. Rostafińskiego 9), DS2 Babilon (ul. Rostafińskiego 11), DS3 Akropol (ul. Tokarskiego 1), DS4 Filutek (ul. Rostafińskiego 10), DS5 Strumyk (ul. Rostafińskiego 8), DS6 Bratek (ul. Rostafińskiego 6), DS7 Zaścianek (ul. Rostafińskiego 4), DS8 Stokrotka (ul. Rostafińskiego 2; na stronie oznaczone jako „remont”), DS9 Omega (ul. Budryka 9), DS10 Hajduczek (ul. Budryka 7), DS11 Bonus (ul. Budryka 5), DS12 Promyk (ul. Budryka 3), DS13 Straszny Dwór (ul. Budryka 1), DS14 Kapitol (ul. Budryka 2), DS15 Maraton (ul. Tokarskiego 10), DS16 Itaka (ul. Tokarskiego 8), DS17 Arkadia (ul. Tokarskiego 6), DS18 Odyseja (ul. Tokarskiego 4), DS19 Apollo (ul. Tokarskiego 2) oraz I DS Alfa (ul. Reymonta 17)."
+  evaluation_criteria:
+    - "W odpowiedzi wymieniono DS1 Olimp."
+    - "W odpowiedzi wymieniono DS2 Babilon."
+    - "W odpowiedzi wymieniono DS3 Akropol."
+    - "W odpowiedzi wymieniono DS4 Filutek."
+    - "W odpowiedzi wymieniono DS5 Strumyk."
+    - "W odpowiedzi wymieniono DS6 Bratek."
+    - "W odpowiedzi wymieniono DS7 Zaścianek."
+    - "W odpowiedzi wymieniono DS8 Stokrotka oraz zaznaczono, że na stronie jest oznaczone jako „remont”."
+    - "W odpowiedzi wymieniono DS9 Omega."
+    - "W odpowiedzi wymieniono DS10 Hajduczek."
+    - "W odpowiedzi wymieniono DS11 Bonus."
+    - "W odpowiedzi wymieniono DS12 Promyk."
+    - "W odpowiedzi wymieniono DS13 Straszny Dwór."
+    - "W odpowiedzi wymieniono DS14 Kapitol."
+    - "W odpowiedzi wymieniono DS15 Maraton."
+    - "W odpowiedzi wymieniono DS16 Itaka."
+    - "W odpowiedzi wymieniono DS17 Arkadia."
+    - "W odpowiedzi wymieniono DS18 Odyseja."
+    - "W odpowiedzi wymieniono DS19 Apollo."
+    - "W odpowiedzi wymieniono I DS Alfa."
+  source_url: "https://www.miasteczko.agh.edu.pl/strefa-mieszkanca/domy-studenckie.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jaki jest harmonogram składania wniosków o miejsce w domu studenckim MS AGH dla aktualnych studentów AGH na rok akademicki 2025/2026?"
+  answer: "Harmonogram dotyczy aktualnych studentów AGH studiów stacjonarnych I i II stopnia i jest realizowany w systemie CRM pod adresem https://akademik.agh.edu.pl/. W trybie podstawowym składanie elektronicznych wniosków startuje 30 maja (piątek), a kończy się 6 czerwca (piątek). Informacje o decyzji (przyznaniu/odmowie miejsca) mają zostać przekazane studentom drogą elektroniczną do 30 czerwca (poniedziałek). Złożenie wniosku po terminie jest możliwe jedynie w procedurze wolnej sprzedaży miejsc; tryb dodatkowy nie zostanie uruchomiony. Strona wskazuje też, że wnioski dla kandydatów, którzy nie mają jeszcze statusu studenta AGH (np. na 1 rok I stopnia oraz na 1 rok II stopnia rekrutujących się między lipcem a wrześniem) będą dostępne później i zostaną opisane w odrębnych dokumentach na stronie https://akademik.agh.edu.pl/dokumenty/. Źródło: https://akademik.agh.edu.pl/dokumenty/2025/harmonogram-crm"
+  evaluation_criteria:
+    - "Wskazano, że harmonogram dotyczy aktualnych studentów AGH studiów stacjonarnych I i II stopnia."
+    - "Podano, że wnioski składa się elektronicznie w systemie https://akademik.agh.edu.pl/."
+    - "Podano datę rozpoczęcia trybu podstawowego: 30 maja."
+    - "Podano datę zakończenia trybu podstawowego: 6 czerwca."
+    - "Podano termin przekazania decyzji w trybie podstawowym: do 30 czerwca."
+    - "Zaznaczono, że wnioski po terminie są możliwe tylko w ramach wolnej sprzedaży miejsc."
+    - "Zaznaczono, że tryb dodatkowy nie zostanie uruchomiony."
+    - "Wspomniano o odrębnych harmonogramach dla kandydatów bez statusu studenta AGH i wskazano stronę dokumentów."
+  source_url: "https://akademik.agh.edu.pl/dokumenty/2025/harmonogram-crm"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie tryby przyznawania miejsc (podstawowy, odwoławczy, wolna sprzedaż) przewiduje harmonogram CRM i kto może składać wnioski w ramach wolnej sprzedaży?"
+  answer: "Harmonogram przewiduje: (1) tryb podstawowy (30 maja–6 czerwca) dla aktualnych studentów AGH studiów stacjonarnych I i II stopnia; (2) tryb odwoławczy – tylko dla osób, które w trybie podstawowym otrzymały decyzję negatywną: składanie wniosków z rezerwy Prorektora ds. Studenckich trwa od 1 września (poniedziałek) do 5 września (piątek), a informacje o decyzjach mają zostać przekazane do 11 września (czwartek); (3) wolną sprzedaż miejsc – start 12 września (piątek). W ramach wolnej sprzedaży wnioski mogą składać: studenci AGH studiów stacjonarnych, którzy nie złożyli wniosku w trybie podstawowym lub otrzymali decyzję negatywną, studenci AGH studiów niestacjonarnych, studenci innych uczelni oraz osoby nieposiadające statusu studenta. Wnioski w wolnej sprzedaży będą rozpatrywane tylko, jeśli są wolne miejsca, przy czym w pierwszej kolejności rozpatrywane mają być wnioski studentów AGH. Źródło: https://akademik.agh.edu.pl/dokumenty/2025/harmonogram-crm"
+  evaluation_criteria:
+    - "Wymieniono tryb podstawowy i podano jego daty (30 maja–6 czerwca)."
+    - "Wymieniono tryb odwoławczy i warunek dostępu: tylko po decyzji negatywnej w trybie podstawowym."
+    - "Podano daty trybu odwoławczego: 1 września start, 5 września koniec."
+    - "Podano termin przekazania decyzji w trybie odwoławczym: do 11 września."
+    - "Wskazano, że tryb odwoławczy dotyczy wniosków z rezerwy Prorektora ds. Studenckich."
+    - "Wymieniono wolną sprzedaż miejsc i podano datę startu: 12 września."
+    - "Wymieniono wszystkie grupy uprawnione do składania wniosków w wolnej sprzedaży (studenci AGH stacjonarni bez wniosku / z odmową, studenci AGH niestacjonarni, studenci innych uczelni, osoby bez statusu studenta)."
+    - "Zaznaczono warunek rozpatrywania: tylko przy dostępności wolnych miejsc."
+    - "Zaznaczono priorytet rozpatrywania wniosków studentów AGH."
+  source_url: "https://akademik.agh.edu.pl/dokumenty/2025/harmonogram-crm"
+  source_ref: "html_chunk_1"
+
+- question: "Czego dotyczy dokument programu studiów podyplomowych „Zarządzanie jakością w przedsiębiorstwie” (ZJPSP) i dla kogo jest przeznaczony?"
+  answer: "Dokument opisuje program studiów podyplomowych „Zarządzanie jakością w przedsiębiorstwie” w AGH. Z opisu wynika, że studia są przeznaczone dla osób zajmujących się zawodowo zagadnieniami związanymi z zarządzaniem i doskonaleniem jakości w przedsiębiorstwach. Program obejmuje m.in. tematykę zarządzania jakością i jest zorganizowany w formie kilkunastu zajęć dydaktycznych — w publicznie widocznych fragmentach wskazano, że program obejmuje 18 przedmiotów oraz konsultacje. W informacjach organizacyjnych pojawia się też kontakt do osoby obsługującej sprawy studiów (Danuta Sonik) wraz z danymi kontaktowymi (telefon, e-mail). Źródło: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-zjpsp-p-s"
+  evaluation_criteria:
+    - "Wskazano, że dokument dotyczy programu studiów podyplomowych „Zarządzanie jakością w przedsiębiorstwie” (ZJPSP) w AGH."
+    - "Opisano grupę docelową: osoby zajmujące się zawodowo zarządzaniem i doskonaleniem jakości w przedsiębiorstwach."
+    - "Podano informację, że program obejmuje 18 przedmiotów oraz konsultacje."
+    - "Uwzględniono informacje kontaktowe widoczne w treści (Danuta Sonik jako osoba do kontaktu oraz e-mail)."
+  source_url: "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-zjpsp-p-s"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie informacje kontaktowe i organizacyjne podaje dokument programu ZJPSP (edycja 2025) dla kandydatów/słuchaczy?"
+  answer: "W widocznych publicznie fragmentach dokumentu programu ZJPSP podano dane kontaktowe do obsługi (osoba do kontaktu: Danuta Sonik), w tym numer telefonu oraz adres e-mail: dsonik@agh.edu.pl. Źródło: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-zjpsp-p-s"
+  evaluation_criteria:
+    - "Wskazano osobę do kontaktu: Danuta Sonik."
+    - "Podano adres e-mail kontaktowy: dsonik@agh.edu.pl."
+    - "Zaznaczono, że dokument zawiera także numer telefonu kontaktowego (jeśli występuje w treści)."
+  source_url: "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-zjpsp-p-s"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie zasady obowiązują zmotoryzowanych mieszkańców Miasteczka Studenckiego AGH w zakresie identyfikatora pojazdu i parkowania na terenie MS AGH?"
+  answer: "Ogłoszenie informuje, że zmotoryzowani mieszkańcy MS AGH, którzy nie mają aktualnego identyfikatora pojazdu (karty postojowej) na rok akademicki 2012/2013, powinni zgłosić się do administracji swojego domu studenckiego, złożyć wniosek i uiścić opłatę 10 zł. Każdy mieszkaniec może nabyć tylko jeden identyfikator przypisany do jednego pojazdu. Jednocześnie podkreślono, że posiadanie identyfikatora nie gwarantuje zapewnienia miejsca postojowego na terenie MS AGH. Wnioski należało składać w administracji właściwego DS do 09.11.2012 (piątek), a odbiór identyfikatorów oraz nabywanie uprawnień było możliwe w sekretariacie MS w dniach 12.11.2012–16.11.2012 w godzinach 9:00–13:00."
+  evaluation_criteria:
+    - "Wskazano, że dotyczy to ogłoszenia dla roku akademickiego 2012/2013."
+    - "Podano, że brakujący identyfikator uzyskuje się przez złożenie wniosku w administracji DS."
+    - "Podano wysokość opłaty: 10 zł."
+    - "Wskazano limit: jeden identyfikator na mieszkańca (przypisany do pojazdu)."
+    - "Uwzględniono informację, że identyfikator nie gwarantuje miejsca parkingowego."
+    - "Podano termin składania wniosków: do 09.11.2012."
+    - "Podano terminy i godziny odbioru identyfikatorów: 12–16.11.2012, 9:00–13:00."
+  source_url: "https://www.miasteczko.agh.edu.pl/news/107/58/INFORMACJA-DLA-ZMOTORYZOWANYCH-MIESZKAnCoW-MS-AGH.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jak działa system kontroli wjazdu na wybrane ulice MS AGH i jakie są zasady uzyskania uprawnień do wjazdu?"
+  answer: "Ogłoszenie wskazuje, że ul. Rostafińskiego oraz ul. Tokarskiego (odcinek między basenem AGH a DS 15–17) są objęte systemem kontroli wjazdu. Osoby zainteresowane uprawnieniami do wjazdu powinny zaznaczyć odpowiednie opcje we wniosku. Uprawnienia studentów mieszkających w MS są przypisywane do legitymacji studenckiej, która pełni funkcję karty zbliżeniowej w systemie kontroli wjazdu; pozostali mieszkańcy otrzymują specjalne karty do obsługi systemu. Do czasu oszacowania rzeczywistych kosztów utrzymania systemu posiadanie uprawnień do wjazdu było bezpłatne. Od 17.11.2012 wjazd na ulice objęte kontrolą wjazdu miał być możliwy wyłącznie dla osób posiadających uprawnienia. Wzór wniosku (PDF) zawiera także zobowiązania użytkownika identyfikatora: przestrzeganie przepisów ruchu na terenie MS, parkowanie tylko w miejscach wyznaczonych, umieszczenie identyfikatora w widocznym miejscu oraz zwrot identyfikatora i usunięcie pojazdu po utracie prawa do zamieszkania w DS MS AGH."
+  evaluation_criteria:
+    - "Wymieniono ulice objęte kontrolą wjazdu: ul. Rostafińskiego oraz ul. Tokarskiego (między basenem AGH a DS 15–17)."
+    - "Wskazano, że uprawnienia do wjazdu wybiera się/zaznacza we wniosku."
+    - "Opisano, że studentom uprawnienia przypisywane są do legitymacji studenckiej (karta zbliżeniowa)."
+    - "Opisano, że pozostali mieszkańcy otrzymują osobne karty do systemu."
+    - "Zaznaczono, że uprawnienia do czasu oszacowania kosztów były bezpłatne."
+    - "Podano zasadę od 17.11.2012: wjazd tylko dla osób z uprawnieniami."
+    - "Uwzględniono kluczowe zobowiązania z wzoru wniosku (przepisy, parkowanie w wyznaczonych miejscach, widoczny identyfikator, zwrot i usunięcie pojazdu po utracie prawa do mieszkania)."
+  source_url: "https://www.miasteczko.agh.edu.pl/news/107/58/INFORMACJA-DLA-ZMOTORYZOWANYCH-MIESZKAnCoW-MS-AGH.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie jest stanowisko i przynależność organizacyjna mgr Agaty Bisping w Akademii Górniczo-Hutniczej (wydział i katedra)?"
+  answer: "W systemie informacyjnym AGH (SKOS) osoba jest opisana jako **Agata Bisping, mgr**. W profilu wskazano jej **główne miejsce pracy** w **Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie**, na **Wydziale Humanistycznym**, w **Katedrze Studiów nad Społeczeństwem i Technologią**. W publicznych materiałach Wydziału Humanistycznego AGH pojawia się także jako osoba powiązana z tą katedrą (np. w zestawieniach organizacyjnych), a w zewnętrznym opisie wydarzenia jest określana jako **doktorantka w Szkole Doktorskiej AGH**. Źródła: https://skos.agh.edu.pl/osoba/agata-bisping-10515.html ; https://wh.agh.edu.pl/nauka/szkola-doktorska/ ; https://kongres.miasta.pl/prelegenci/agata-bisping/"
+  evaluation_criteria:
+    - "W odpowiedzi podano pełne imię i nazwisko: Agata Bisping."
+    - "Wskazano tytuł/stopień widoczny w profilu: mgr."
+    - "Wskazano uczelnię: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie."
+    - "Wymieniono wydział: Wydział Humanistyczny."
+    - "Wymieniono jednostkę: Katedra Studiów nad Społeczeństwem i Technologią."
+    - "Zaznaczono, że profil SKOS wskazuje 'główne miejsce pracy' (a niekoniecznie formalne stanowisko etatowe)."
+    - "Jeśli wspomniano o doktorantce: wskazano, że informacja pochodzi z materiałów/biogramu poza SKOS (Szkoła Doktorska WH / zewnętrzny opis)."
+  source_url: "https://skos.agh.edu.pl/osoba/agata-bisping-10515.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie jest stanowisko Danuty Cygal w Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie?"
+  answer: "Danuta Cygal jest pracownikiem gospodarczym w Pionie Spraw Studenckich, w Dziale Domów Studenckich, w Domu Studenckim Nr 1 - 'OLIMP'."
+  evaluation_criteria:
+  - "W odpowiedzi podano pełne imię i nazwisko pracownika."
+  - "Wskazano jednostkę, w której pracuje Danuta Cygal."
+  - "Określono stanowisko Danuty Cygal."
+  - "Wymieniono dział, w którym pracuje."
+  - "Podano nazwę domu studenckiego, w którym pracuje."
+  source_url: "https://skos.agh.edu.pl/osoba/danuta-cygal-10178.html"
+  source_ref: "html_chunk_1"
+
+- question: Jakie są dane kontaktowe mgr Anagha Raghavendrachar Bidarahalli z Akademii Górniczo-Hutniczej?
+  answer: 'Dane kontaktowe mgr Anagha Raghavendrachar Bidarahalli to: telefon +48 12 617 52 50 oraz e-mail, który wymaga włączenia
+    JavaScript, aby go zobaczyć.'
+  evaluation_criteria:
+  - 'Podano pełne imię i nazwisko pracownika: mgr Anagha Raghavendrachar Bidarahalli.'
+  - 'Wskazano numer telefonu: +48 12 617 52 50.'
+  - Zaznaczono, że e-mail wymaga włączenia JavaScript, aby go zobaczyć.
+  source_url: https://skos.agh.edu.pl/osoba/anagha-raghavendrachar-bidarahalli-10888.html
+  source_ref: html_chunk_1
+
+- question: Jakie są możliwości zatrudnienia dla absolwentów kierunku Metalurgia na AGH oraz jakie wskaźniki zatrudnienia
+    są związane z tym kierunkiem?
+  answer: Absolwenci kierunku Metalurgia na AGH mają możliwość pracy w przemyśle metalurgicznym oraz branżach pokrewnych.
+    Obecnie w Polsce działa kilkanaście dużych i kilkadziesiąt mniejszych firm metalurgicznych, w których zatrudnionych jest
+    około 100 tys. pracowników. Z analizy raportów rocznych Centrum Karier AGH wynika, że kierunek Metalurgia posiada jeden
+    z najwyższych wskaźników zatrudnienia w pracy o profilu zgodnym z kierunkiem kształcenia, z ponad 90% absolwentów pracujących
+    w zawodach zgodnych lub częściowo zgodnych z wykształceniem, przy czym 75% z nich podjęło pracę przed obroną.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono możliwości zatrudnienia w przemyśle metalurgicznym oraz branżach pokrewnych.
+  - Podano liczbę zatrudnionych pracowników w branży metalurgicznej w Polsce (około 100 tys.).
+  - Wskazano, że ponad 90% absolwentów kierunku Metalurgia znajduje pracę zgodną z wykształceniem.
+  - Zawarto informację, że 75% zatrudnionych absolwentów podjęło pracę przed obroną.
+  - Odpowiedź odnosi się do analizy raportów rocznych Centrum Karier AGH.
+
+- question: "Jak wygląda szczegółowa organizacja roku akademickiego 2024/2025 w AGH (semestry, zajęcia, sesje i przerwy)?"
+  answer: "Organizacja roku akademickiego 2024/2025 w AGH jest określona zarządzeniem Rektora (Nr 25/2024 z 9 maja 2024). Semestr zimowy trwa od 1.10.2024 do 2.03.2025, w tym zajęcia semestru zimowego od 1.10.2024 do 31.01.2025, wakacje zimowe (ferie świąteczne) od 23.12.2024 do 6.01.2025, zimowa sesja egzaminacyjna część podstawowa od 1.02.2025 do 16.02.2025, zimowa sesja poprawkowa od 17.02.2025 do 23.02.2025 oraz przerwa międzysemestralna od 24.02.2025 do 2.03.2025. Semestr letni trwa od 3.03.2025 do 30.09.2025, w tym zajęcia semestru letniego od 3.03.2025 do 25.06.2025, wakacje wiosenne (ferie świąteczne) od 17.04.2025 do 22.04.2025, letnia sesja egzaminacyjna część podstawowa od 26.06.2025 do 6.07.2025, wakacje letnie od 7.07.2025 do 31.08.2025 oraz letnia sesja poprawkowa od 1.09.2025 do 14.09.2025. Dodatkowo okres 15–30.09.2025 jest przeznaczony na czynności związane z zakończeniem roku 2024/2025 i rozpoczęciem 2025/2026. Źródło (PDF): https://bip.malopolska.pl/api/files/3492776"
+  evaluation_criteria:
+    - "Wskazano, że źródłem jest zarządzenie Rektora AGH Nr 25/2024 z 9 maja 2024."
+    - "Podano ramy semestru zimowego: 1.10.2024–2.03.2025."
+    - "Podano okres zajęć w semestrze zimowym: 1.10.2024–31.01.2025."
+    - "Podano ferie świąteczne: 23.12.2024–6.01.2025."
+    - "Podano zimową sesję podstawową: 1.02.2025–16.02.2025."
+    - "Podano zimową sesję poprawkową: 17.02.2025–23.02.2025."
+    - "Podano przerwę międzysemestralną: 24.02.2025–2.03.2025."
+    - "Podano ramy semestru letniego: 3.03.2025–30.09.2025."
+    - "Podano okres zajęć w semestrze letnim: 3.03.2025–25.06.2025."
+    - "Podano ferie wiosenne: 17.04.2025–22.04.2025."
+    - "Podano letnią sesję podstawową: 26.06.2025–6.07.2025."
+    - "Podano wakacje letnie: 7.07.2025–31.08.2025."
+    - "Podano letnią sesję poprawkową: 1.09.2025–14.09.2025."
+    - "Wskazano okres 15–30.09.2025 jako czas na zakończenie 2024/2025 i rozpoczęcie 2025/2026."
+  source_url: "https://www.agh.edu.pl/home/ckim/dokumenty/inne/harmonogram_roku_akademickiego_agh_2024_2025.pdf"
+  source_ref: "pdf_chunk_1"
+
+- question: "Jakie są dni wolne od zajęć, dni dodatkowo wolne oraz dni z zajęciami prowadzonymi według innego dnia tygodnia w roku akademickim 2024/2025 w AGH?"
+  answer: "Zarządzenie wskazuje dni ustawowo wolne od zajęć dydaktycznych: 1.11.2024, 11.11.2024, 6.01.2025, 1.05.2025, 3.05.2025 oraz 19.06.2025. Dni dodatkowo wolne od zajęć dydaktycznych obejmują: 4.10.2024 (inauguracja roku – dla studiów stacjonarnych) oraz 2.05.2025 i 20.06.2025 (również dla studiów stacjonarnych). Dodatkowo, w wybranych datach zajęcia odbywają się według harmonogramu innego dnia tygodnia: 31.10.2024 wg piątku; 13.11.2024 wg poniedziałku; 7.01.2025 wg poniedziałku; 29.04.2025 wg czwartku; 30.04.2025 wg piątku; 23.06.2025 wg czwartku; 25.06.2025 wg piątku. Źródło (PDF): https://bip.malopolska.pl/api/files/3492776"
+  evaluation_criteria:
+    - "Wymieniono wszystkie dni ustawowo wolne: 1.11.2024, 11.11.2024, 6.01.2025, 1.05.2025, 3.05.2025, 19.06.2025."
+    - "Wymieniono wszystkie dni dodatkowo wolne dla studiów stacjonarnych: 4.10.2024, 2.05.2025, 20.06.2025."
+    - "Podano co najmniej 3 przykłady dni z zajęciami wg innego dnia tygodnia (np. 31.10.2024→piątek, 13.11.2024→poniedziałek, 29.04.2025→czwartek)."
+    - "Ujęto pełną listę dni z przesunięciem harmonogramu: 31.10.2024, 13.11.2024, 7.01.2025, 29.04.2025, 30.04.2025, 23.06.2025, 25.06.2025 oraz przypisane im dni tygodnia."
+    - "Zaznaczono, że dodatkowe dni wolne wskazane są jako obowiązujące dla studiów stacjonarnych."
+  source_url: "https://www.agh.edu.pl/home/ckim/dokumenty/inne/harmonogram_roku_akademickiego_agh_2024_2025.pdf"
+  source_ref: "pdf_chunk_1"
+
+- question: "Jak działają egzaminy wstępne na studia II stopnia w rekrutacji zimowej 2025/2026 w AGH i jakie informacje o egzaminach publikuje Centrum Rekrutacji?"
+  answer: "Strona opisuje egzaminy wstępne na studia II stopnia w rekrutacji zimowej na rok akademicki 2025/2026. Kandydat po uzyskaniu statusu kandydata dostaje szczegółowe informacje o swoim egzaminie w systemie e-Rekrutacja (https://rekrutacja.cr.agh.edu.pl). Na stronie opublikowano tabelę dla kierunków II stopnia, w której dla każdego kierunku podano: (1) formę studiów (stacjonarne/niestacjonarne), (2) formę egzaminu i sposób przeprowadzania (np. UPeL pisemny stacjonarnie, UPeL pisemny zdalnie, tradycyjny ustny/pisemny, albo „brak egzaminu”), (3) czy można uznać wynik ogólnego egzaminu kierunkowego jako składnik E wskaźnika rekrutacji oraz z jakich lat akademickich, oraz (4) termin i godzinę egzaminu (osobno dla cyklu I i II dla studiów stacjonarnych oraz dla cyklu I dla niestacjonarnych). Dodatkowo kalendarz rekrutacji zimowej II stopnia wskazuje ramowe terminy przeprowadzania egzaminów (w lutym 2026, w dwa weekendy dla cykli), oraz że rekrutacja zimowa II stopnia dotyczy kandydatów z obywatelstwem polskim, a cudzoziemcy mają osobny kalendarz na stronie International Students. Źródła: https://rekrutacja.agh.edu.pl/egzaminy/ ; https://rekrutacja.agh.edu.pl/kalendarz-ii-stopnia/ ; https://rekrutacja.cr.agh.edu.pl"
+  evaluation_criteria:
+    - "Wskazano, że chodzi o egzaminy wstępne na studia II stopnia (rekrutacja zimowa 2025/2026)."
+    - "Podano, że szczegóły egzaminu są dostępne w e-Rekrutacji po uzyskaniu statusu kandydata."
+    - "Opisano, jakie kolumny/informacje zawiera tabela na stronie (kierunek, forma studiów, forma egzaminu, uznanie egzaminu kierunkowego, terminy/godziny w cyklach)."
+    - "Wymieniono główne typy form egzaminu widoczne na stronie (UPeL pisemny stacjonarnie, UPeL pisemny zdalnie, tradycyjny ustny/pisemny, brak egzaminu)."
+    - "Wyjaśniono, że strona podaje możliwość (i rok/lata) uznania ogólnego egzaminu kierunkowego jako składnika E."
+    - "Uwzględniono, że kalendarz II stopnia podaje ramowe terminy egzaminów w lutym 2026 (dwa cykle dla stacjonarnych, jeden dla niestacjonarnych)."
+    - "Wspomniano, że kalendarz zimowy II stopnia dotyczy kandydatów z obywatelstwem polskim i wskazano odrębny kalendarz dla cudzoziemców."
+  source_url: "https://rekrutacja.agh.edu.pl/egzaminy/"
+  source_ref: "html_chunk_1"
+
+- question: "Ile kierunków można zadeklarować w jednym cyklu rekrutacji zimowej na studia II stopnia w AGH i jakie warunki muszą być spełnione, aby zadeklarować kilka kierunków z egzaminami?"
+  answer: "W rekrutacji zimowej 2025/2026 na studia II stopnia można zadeklarować maksymalnie trzy kierunki w danym cyklu rekrutacyjnym, ale tylko pod warunkiem, że na wybranych kierunkach są prowadzone egzaminy wstępne (czyli waga egzaminu jest większa niż 0) oraz terminy egzaminów dla tych kierunków nie pokrywają się. Jeśli na danym kierunku jest „brak egzaminu” albo waga egzaminu wynosi 0, nie spełnia to warunku deklarowania wielu kierunków „z egzaminami” w tym samym cyklu. Informacja o tym, czy egzamin jest brany do wskaźnika rekrutacji II stopnia, wynika też z opisu składnika E: E to punkty z egzaminu wstępnego w skali 0–100 i są uwzględniane tylko wtedy, gdy jego waga została określona na wartość > 0 (a pozostałą część WR stanowi średnia ocen ze studiów z wagami wE i wS). Źródła: https://rekrutacja.agh.edu.pl/egzaminy/ ; https://rekrutacja.agh.edu.pl/warunki-rekrutacji/"
+  evaluation_criteria:
+    - "Podano limit: maksymalnie 3 kierunki w jednym cyklu rekrutacyjnym (II stopień, rekrutacja zimowa 2025/2026)."
+    - "Wskazano warunek 1: na wszystkich wybranych kierunkach muszą być prowadzone egzaminy wstępne (waga egzaminu > 0)."
+    - "Wskazano warunek 2: terminy egzaminów nie mogą się pokrywać."
+    - "Zaznaczono, że na stronie są kierunki z oznaczeniem „brak egzaminu” (co wpływa na możliwość wyboru kilku kierunków „z egzaminami”)."
+    - "Wyjaśniono, czym jest składnik E w WR II stopnia (punkty z egzaminu 0–100) i że jest liczony tylko, gdy waga egzaminu > 0."
+    - "Wspomniano o konstrukcji WR II stopnia (wE·E + wS·S) oraz że wagi są przypisane do kierunków."
+  source_url: "https://rekrutacja.agh.edu.pl/egzaminy/"
+  source_ref: "html_chunk_1"
+
+- question: "Czego dotyczy Uchwała nr 108/2025 Senatu AGH (z 26 listopada 2025 r.) i jaka jest jej decyzja końcowa?"
+  answer: "Uchwała nr 108/2025 Senatu AGH z dnia **26 listopada 2025 r.** dotyczy postępowania w sprawie **poparcia wniosku o nadanie tytułu profesora dr. hab. Jerzemu Sanetrze**. Decyzja końcowa jest negatywna: **Senat AGH odmawia poparcia wniosku** (§1), a uchwała **wchodzi w życie z dniem podjęcia** (§2). Dokument wskazuje podstawy prawne (m.in. przepisy ustawy z 14 marca 2003 r. o stopniach naukowych i tytule naukowym oraz przepisy wprowadzające PSWiN z 2018 r.) i zawiera obszerne uzasadnienie przebiegu wznowionego postępowania oraz powodów odmowy. Źródło: https://dok.agh.edu.pl/file.php/16528/16528.pdf"
+  evaluation_criteria:
+    - "Podano numer uchwały: 108/2025."
+    - "Podano organ: Senat AGH."
+    - "Podano datę uchwały: 26 listopada 2025 r."
+    - "Podano, że dotyczy wniosku o nadanie tytułu profesora dr. hab. Jerzemu Sanetrze."
+    - "Jednoznacznie wskazano decyzję: odmowa poparcia wniosku (Senat AGH odmawia poparcia)."
+    - "Wskazano, że uchwała wchodzi w życie z dniem podjęcia."
+    - "Wspomniano, że dokument zawiera podstawy prawne i uzasadnienie."
+  source_url: "https://dok.agh.edu.pl/doc.php?id=16528"
+  source_ref: "pdf_chunk_1"
+
+- question: "Jakie były główne przesłanki uzasadnienia odmowy poparcia wniosku o tytuł profesora dla dr. hab. Jerzego Sanetry według Uchwały nr 108/2025?"
+  answer: "Uzasadnienie opisuje wznowione postępowanie po rozstrzygnięciu sądowym: wskazano m.in. wyrok **Naczelnego Sądu Administracyjnego** (24.09.2021), który uchylił wcześniejsze rozstrzygnięcia w sprawie (w tym decyzję Centralnej Komisji oraz uchwałę Rady Wydziału Fizyki i Informatyki Stosowanej). Ze względu na przepisy przejściowe (art. 187 ust. 4 ustawy wprowadzającej PSWiN) oraz zmianę kompetencji po wejściu nowej ustawy, dalsze czynności przejął Senat AGH, który powołał **zespół przygotowujący wnioski** (Uchwała 125/2024) w składzie: **prof. dr hab. Bartłomiej Szafran (przewodniczący), prof. dr hab. Janusz Wolny, prof. dr hab. Janusz Toboła**. Sporządzono **cztery recenzje** (wskazani recenzenci m.in. z PAN w Łodzi, UG, UW, UMK), przy czym recenzenci mieli oceniać dorobek z pominięciem określonej monografii stanowiącej część wniosku. Kluczowe przesłanki odmowy: **wszystkie cztery recenzje były negatywne**; recenzenci wskazywali m.in. że osiągnięcia naukowe nie przekraczają istotnie wymagań habilitacyjnych, brak przełomowych publikacji i ugruntowanej pozycji, dorobek po habilitacji opiera się głównie na publikacjach wieloautorskich (rzadko jako pierwszy/korespondujący autor), niskie wskaźniki bibliometryczne (cytowania, indeks Hirscha), brak zaproszonych wykładów o renomie międzynarodowej i ograniczoną rozpoznawalność międzynarodową. Dydaktyka i działalność organizacyjna była odnotowana (wykłady/ćwiczenia, promotorstwa, funkcje prodziekańskie, projekty), ale w podsumowaniu uznano, że dorobek naukowy nie spełnia ustawowych przesłanek do tytułu profesora. Dokument zawiera też pouczenie: przysługuje **odwołanie do Rady Doskonałości Naukowej** w terminie **1 miesiąca** od otrzymania uchwały, za pośrednictwem Senatu AGH. Źródło: https://dok.agh.edu.pl/file.php/16528/16528.pdf"
+  evaluation_criteria:
+    - "Wskazano, że uzasadnienie odnosi się do wznowionego postępowania po wyroku NSA (24.09.2021) i opisuje skutki tego wyroku."
+    - "Wskazano, że Senat przejął kompetencje i powołał zespół (Uchwała 125/2024) oraz podano skład zespołu."
+    - "Wskazano, że sporządzono cztery recenzje i że wszystkie były negatywne."
+    - "Podano co najmniej 3 kluczowe zarzuty/wnioski recenzentów dot. dorobku naukowego (np. brak przełomowych publikacji, dorobek wieloautorski, niskie wskaźniki bibliometryczne, ograniczona rozpoznawalność międzynarodowa)."
+    - "Uwzględniono informację o ocenie dydaktycznej/organizacyjnej (że była odnotowana, częściowo oceniana pozytywnie) oraz że to nie zmieniło końcowej konkluzji."
+    - "Wskazano końcową konkluzję Senatu: dorobek nie spełnia przesłanek do nadania tytułu profesora."
+    - "Uwzględniono pouczenie o odwołaniu do RDN (termin 1 miesiąc, za pośrednictwem Senatu AGH)."
+  source_url: "https://dok.agh.edu.pl/doc.php?id=16528"
+  source_ref: "pdf_chunk_1"
+
+- question: "Na czym polega program „Prymusi AGH” dla kandydatów na studia I stopnia i jakie są kryteria zakwalifikowania do programu w roku 2025/2026?"
+  answer: "Program „Prymusi AGH” (w ramach inicjatywy IDUB) jest skierowany do najlepszych kandydatów podejmujących po raz pierwszy studia stacjonarne I stopnia w AGH i ma umożliwiać korzystanie z benefitów (np. dodatkowe nieodpłatne formy kształcenia i rozwoju oraz/lub bezpłatne miejsce w domu studenckim – przy spełnieniu warunków akademika). Do programu mogą zostać zakwalifikowani kandydaci, którzy: (1) znaleźli się wśród 5% najlepszych na liście rankingowej w całej uczelni i uzyskali wskaźnik rekrutacji (WR) ≥ 950 pkt, albo (2) zostali przyjęci jako laureaci/finaliści olimpiad stopnia centralnego (uprawnieni do przyjęcia z pominięciem postępowania kwalifikacyjnego), albo (3) uzyskali WR ≥ 950 pkt (druga grupa — gdy nie kwalifikuje się do grupy pierwszej). Zasady szczegółowe obejmują m.in. tworzenie list rankingowych, kwalifikowanie w 2 grupach oraz regułę, że przy remisie na ostatnim miejscu listy dołącza się wszystkich z tym samym WR (nawet jeśli przekroczy to limit 5%). Źródła: https://rekrutacja.agh.edu.pl/prymusi-agh/ ; https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/07/2023_prymusi_agh_zarzadzenie_35_2023_zalacznik_nr_1.pdf ; https://akademik.agh.edu.pl/dokumenty/"
+  evaluation_criteria:
+    - "Wskazano, że „Prymusi AGH” dotyczy najlepszych kandydatów podejmujących po raz pierwszy studia stacjonarne I stopnia w AGH."
+    - "Wymieniono główne benefity programu (dodatkowe nieodpłatne formy kształcenia/rozwoju oraz bezpłatne miejsce w DS, z zastrzeżeniem spełnienia warunków akademika)."
+    - "Podano podstawowe kryteria kwalifikacji: 5% najlepszych + WR ≥ 950 oraz/lub przyjęcie jako laureat/finalista olimpiady."
+    - "Wyjaśniono podział na dwie grupy uczestników (grupa 1: 5% + WR ≥ 950 lub olimpijczycy; grupa 2: WR ≥ 950 i brak kwalifikacji do grupy 1)."
+    - "Uwzględniono regułę o remisie na końcu listy rankingowej (włączenie wszystkich z takim samym WR)."
+    - "Dodano linki do źródeł w treści odpowiedzi."
+  source_url: "https://rekrutacja.agh.edu.pl/prymusi-agh/"
+  source_ref: "html_chunk_1"
+
+- question: "Jak wygląda proces przystąpienia do programu „Prymusi AGH” / „Prymusi AGH 2.0” oraz jakie są kluczowe zasady przyznawania benefitów (limity, kolejność zgłoszeń, obowiązki, PIT)?"
+  answer: "Na stronie opisano dwa programy: „Prymusi AGH” (I stopień) oraz „Prymusi AGH 2.0” (II stopień). W obu przypadkach AGH dysponuje ograniczoną liczbą świadczeń/miejsc w ramach benefitów, a o kwalifikacji do konkretnych benefitów decyduje kolejność zgłoszeń (do wyczerpania miejsc). W programie I stopnia benefity obejmują m.in. nieodpłatne kursy/szkolenia/tutoring oraz bezpłatne miejsce w DS (pod warunkiem spełnienia wymagań akademika). Strona doprecyzowuje organizację kursów: realizacja w semestrze letnim (od marca), informacja o terminach ma pojawiać się w lutym, kwalifikacja po sesji zimowej; zaproszenie do zapisów dostaje student wpisany na drugi semestr bez deficytu ECTS, a przydział do grup kursowych odbywa się wg kolejności zgłoszeń. W programie II stopnia („Prymusi AGH 2.0”) kwalifikowane są osoby podejmujące po raz pierwszy studia stacjonarne II stopnia w AGH; podstawą są listy rankingowe tworzone osobno dla każdego kierunku wg wskaźnika rekrutacji. Strona wskazuje benefit tutoringu naukowego (indywidualne podejście, wybór tutora, elastyczna tematyka — nie musi być ściśle związana z kierunkiem). Ważnym elementem obu programów są obowiązki formalne i podatkowe: beneficjentom korzystającym z nieodpłatnych świadczeń wystawiana jest informacja PIT za rok, w którym realizowali benefit(y), a na stronie dostępny jest wzór oświadczenia do celów podatkowych (PDF). Źródła: https://rekrutacja.agh.edu.pl/prymusi-agh/ ; https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/07/2023_prymusi_agh_zarzadzenie_35_2023_zalacznik_nr_1.pdf ; https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/05/Prymusi-2.0.pdf ; https://rekrutacja.agh.edu.pl/wp-content/uploads/2023/08/oswiadczenie-dla-celow-podatkowych.pdf"
+  evaluation_criteria:
+    - "Wskazano, że liczba benefitów/miejsc jest ograniczona, a decyduje kolejność zgłoszeń (do wyczerpania miejsc)."
+    - "Wymieniono benefity dla I stopnia: nieodpłatne formy kształcenia/rozwoju oraz bezpłatne miejsce w DS (z warunkami)."
+    - "Opisano organizację kursów I stopnia: semestr letni (od marca), informacja o terminie w lutym, kwalifikacja po sesji zimowej."
+    - "Wskazano warunek zaproszenia do zapisów na kursy: wpis na drugi semestr bez deficytu ECTS."
+    - "Wskazano, że przydział do grup kursowych jest wg kolejności zgłoszeń i do wyczerpania miejsc."
+    - "Wyjaśniono zasady kwalifikacji do „Prymusi AGH 2.0”: ranking osobno dla każdego kierunku wg wskaźnika rekrutacji; program dla kandydatów podejmujących po raz pierwszy studia stacjonarne II stopnia."
+    - "Opisano tutoring w „Prymusi AGH 2.0” (wybór tutora, indywidualne cele, elastyczna tematyka)."
+    - "Uwzględniono informacje podatkowe: wystawienie PIT za nieodpłatne świadczenia + dostępny wzór oświadczenia do celów podatkowych."
+    - "Dodano linki do źródeł w treści odpowiedzi."
+  source_url: "https://rekrutacja.agh.edu.pl/prymusi-agh/"
+  source_ref: "html_chunk_1"
+
+- question: "Jak działa PPK w AGH i na czym polega autozapis/ponowny autozapis dla pracowników oraz zleceniobiorców?"
+  answer: "PPK (Pracownicze Plany Kapitałowe) to dobrowolny program długoterminowego oszczędzania na przyszłość (wypłata głównie po 60. roku życia), współfinansowany przez pracownika, pracodawcę i państwo. W PPK obowiązuje zasada autozapisu: pracodawca automatycznie zapisuje osoby zatrudnione (w tym pracowników i zleceniobiorców) w wieku 18–55 lat podlegające obowiązkowym ubezpieczeniom emerytalnemu i rentowym, o ile nie złożyły deklaracji rezygnacji z wpłat. W przypadku AGH wskazano, że pierwszy autozapis był 09.04.2021, a ponowny autozapis następuje cyklicznie co 4 lata (np. 2023, 2027, 2031 itd.). Ponowny autozapis dotyczy osób 18–55 lat, które wcześniej złożyły rezygnację (np. przed 01.03.2023) — jeżeli nie złożą nowej deklaracji rezygnacji, pracodawca zapisuje je ponownie do PPK bez konieczności uzyskania ich zgody. Źródła: https://www.agh.edu.pl/pracownicy/pracownicze-plany-kapitalowe , https://kse.agh.edu.pl/ppk-na-agh/ , https://www.agh.edu.pl/home/ckim/dokumenty/ppk/Poradnik_Pracownika_To_warto_wiedziec_o_PPK.pdf"
+  evaluation_criteria:
+    - "Wyjaśniono, że PPK jest dobrowolnym programem długoterminowego oszczędzania współfinansowanym przez pracownika, pracodawcę i państwo."
+    - "Opisano zasadę autozapisu i wskazano, kogo dotyczy (osoby 18–55 lat; pracownicy i zleceniobiorcy; obowiązkowe ubezpieczenia emerytalne i rentowe)."
+    - "Wskazano możliwość rezygnacji poprzez złożenie deklaracji rezygnacji z dokonywania wpłat."
+    - "Podano datę pierwszego autozapisu w AGH: 09.04.2021."
+    - "Podano, że ponowny autozapis odbywa się co 4 lata (np. 2023, 2027, 2031...)."
+    - "Wyjaśniono mechanizm ponownego autozapisu: brak nowej rezygnacji = ponowny zapis bez zgody osoby zatrudnionej."
+    - "Dodano linki do źródeł w treści odpowiedzi."
+  source_url: "https://www.agh.edu.pl/pracownicy/pracownicze-plany-kapitalowe"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie są wpłaty do PPK oraz jakie są zasady wypłaty środków (po 60 r.ż. i w sytuacjach wyjątkowych)?"
+  answer: "Wpłaty do PPK pochodzą z trzech źródeł: od pracownika (standardowo 2% wynagrodzenia, z możliwością podwyższenia do 4%; przy niższych zarobkach wpłata może zostać obniżona nawet do 0,5%), od pracodawcy (standardowo 1,5% wynagrodzenia, z możliwością podwyższenia do 4%) oraz od państwa (wpłata powitalna 250 zł oraz dopłata roczna 240 zł przy spełnieniu warunków). Środki są prywatne i podlegają dziedziczeniu, a oszczędności są inwestowane w fundusze zdefiniowanej daty. Po ukończeniu 60 lat można wypłacić środki w całości, ale najkorzystniejszy podatkowo wariant to 25% jednorazowo i 75% w co najmniej 120 miesięcznych ratach (wtedy nie ma podatku od zysków kapitałowych). Możliwe jest też wcześniejsze skorzystanie ze środków w określonych sytuacjach: w razie poważnej choroby (do 25% bez obowiązku zwrotu) oraz na pokrycie wkładu własnego przy kredycie mieszkaniowym (do 100% z obowiązkiem zwrotu w ciągu 15 lat, dla osób przed 45 r.ż.). Uczestnik może w dowolnym momencie zrezygnować (deklaracja rezygnacji) i w dowolnym momencie ponownie przystąpić (wniosek o dokonywanie wpłat). Źródło: https://www.agh.edu.pl/home/ckim/dokumenty/ppk/Poradnik_Pracownika_To_warto_wiedziec_o_PPK.pdf"
+  evaluation_criteria:
+    - "Podano 3 źródła finansowania PPK: pracownik, pracodawca, państwo."
+    - "Podano typowe stawki wpłat: pracownik 2% (do 4%), pracodawca 1,5% (do 4%)."
+    - "Uwzględniono dopłaty państwa: 250 zł wpłaty powitalnej i 240 zł dopłaty rocznej."
+    - "Wskazano, że środki są prywatne i dziedziczone."
+    - "Opisano rekomendowany wariant wypłaty po 60 r.ż.: 25% jednorazowo + 75% w ≥120 ratach oraz korzyść podatkową."
+    - "Wymieniono wcześniejsze wypłaty: poważna choroba (do 25% bez zwrotu) oraz mieszkaniowa (do 100% ze zwrotem do 15 lat, <45 lat)."
+    - "Wspomniano o możliwości rezygnacji i ponownego przystąpienia."
+    - "Dodano link do źródła w treści odpowiedzi."
+  source_url: "https://www.agh.edu.pl/pracownicy/pracownicze-plany-kapitalowe"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie kierunki studiów oferuje AGH w rekrutacji na rok 2026 (rok akademicki 2026/2027) i w jakich głównych kategoriach (stopień, tryb, język, rekrutacja letnia/zimowa)?"
+  answer: "Oferta kierunków AGH jest prezentowana jako katalog kierunków studiów z podziałem na: **I stopnia** oraz **II stopnia**, a także typ naboru (**rekrutacja letnia**, **rekrutacja zimowa** oraz ścieżki typu **„po licencjacie”**). Dodatkowo kierunki są kategoryzowane wg trybu finansowania/formy: **stacjonarne bezpłatne**, **stacjonarne płatne** oraz **niestacjonarne płatne**, a część programów dostępna jest także w sekcji **„In English”** (kierunki prowadzone w języku angielskim). Katalog pozwala filtrować kierunki m.in. po **wydziale**, **dyscyplinie naukowej**, **uzyskiwanym tytule** (inżynier/licencjat/magister/magister inżynier), **przedmiotach maturalnych** oraz po uprawnieniach dla wybranych **olimpiad/konkursów** (np. „O Diamentowy Indeks AGH”). Jeśli chodzi o „rok 2026” w sensie **roku akademickiego 2026/2027**, Centrum Rekrutacji podaje, że rekrutacja na studia I stopnia rozpoczynające cykl kształcenia w 2026/2027 będzie prowadzona **od 01.06.2026 do 30.09.2026** (szczegółowy kalendarz ma zostać opublikowany później) — a lista kierunków dla danej edycji rekrutacji jest publikowana w tym samym katalogu kierunków. Źródła: https://rekrutacja.agh.edu.pl/kierunki-studiow/ ; https://rekrutacja.agh.edu.pl/kalendarz/"
+  evaluation_criteria:
+    - "Wskazano, że katalog kierunków obejmuje studia I stopnia i II stopnia."
+    - "Wymieniono kategorie naboru: rekrutacja letnia, rekrutacja zimowa oraz ścieżki typu „po licencjacie”."
+    - "Wymieniono formy/typy odpłatności: stacjonarne bezpłatne, stacjonarne płatne, niestacjonarne płatne."
+    - "Wspomniano o dostępności kierunków w języku angielskim (sekcja „In English”)."
+    - "Uwzględniono przykładowe filtry oferty (wydział, dyscyplina, uzyskiwany tytuł, przedmioty maturalne, olimpiady)."
+    - "Podano ramy czasowe rekrutacji na rok akademicki 2026/2027 dla studiów I stopnia: 01.06.2026–30.09.2026."
+    - "Dodano linki do źródeł w treści odpowiedzi."
+  source_url: "https://rekrutacja.agh.edu.pl/kierunki-studiow/"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie są przykłady najpopularniejszych kierunków studiów I stopnia w AGH (TOP 10) oraz które kierunki mają najwyższe progi punktowe?"
+  answer: "W zestawieniu TOP 10 dla **studiów stacjonarnych I stopnia (cykl I)** jako najpopularniejsze kierunki wg liczby podań wskazano m.in.: **Informatyka i Systemy Inteligentne (844)**, **Informatyka (720)**, **Automatyka i Robotyka (706)**, **Mechanika i Budowa Maszyn (612)**, **Budownictwo (583)**, **Inżynieria i Analiza Danych (546)**, **Informatyka Stosowana (536)**, **Informatyka Społeczna (489)**, **Matematyka (475)**, **Cyberbezpieczeństwo (466)**. W rankingu „najbardziej obleganych” (podań na jedno miejsce) najwyżej pokazano m.in.: **Cyberbezpieczeństwo (10,4 podań/miejsce; 45 miejsc)**, **Inżynieria i Analiza Danych (9,1; 60 miejsc)**, **Informatyka i Systemy Inteligentne (8,0; 105 miejsc)**, **Informatyka Stosowana (7,4; 72 miejsca)**, **Rewitalizacja Terenów Zdegradowanych (7,1; 15 miejsc)**. Z kolei w TOP 10 kierunków z najwyższym progiem punktowym (WR) wskazano m.in.: **Informatyka i Systemy Inteligentne (992)**, **Informatyka Społeczna (976)**, **Automatyka i Robotyka (960)**, **Informatyka Stosowana (960)**, **Inżynieria i Analiza Danych (957)**, **Cyberbezpieczeństwo (950)**, **Fizyka Techniczna (930)**, **Teleinformatyka (920)**, **Informatyka Medyczna (910)**, **Energetyka Odnawialna i Zarządzanie Energią (905)**. Źródło: https://rekrutacja.agh.edu.pl/top_10/"
+  evaluation_criteria:
+    - "Podano co najmniej 5 przykładów z listy TOP 10 wg liczby podań (z wartościami)."
+    - "Uwzględniono, że zestawienie dotyczy studiów stacjonarnych I stopnia (cykl I)."
+    - "Wskazano co najmniej 3 kierunki z rankingu podań na miejsce wraz z liczbą miejsc i wskaźnikiem podań/miejsce."
+    - "Podano co najmniej 5 kierunków z TOP 10 najwyższych progów punktowych wraz z WR."
+    - "Dodano link do źródła w treści odpowiedzi."
+  source_url: "https://rekrutacja.agh.edu.pl/kierunki-studiow/"
+  source_ref: "html_chunk_2"
+
+- question: "Jakie są kluczowe liczby opisujące skalę kształcenia w AGH (wydziały, liczba kierunków) w najnowszej statystyce publikowanej przez COK?"
+  answer: "Według strony „Kształcenie w liczbach” prowadzonej przez Centrum Obsługi Kształcenia (COK), w roku akademickim **2024/2025** kształcenie w AGH jest prowadzone na **17 wydziałach** i **88 kierunkach**. W tej samej sekcji COK publikuje również dane archiwalne dla wcześniejszych okresów — np. dla roku akademickiego **2023/2024** wskazano **17 wydziałów** i **81 kierunków**. Źródła: https://www.cok.agh.edu.pl/ksztalcenie-w-liczbach"
+  evaluation_criteria:
+    - "Podano, że dane pochodzą ze strony COK „Kształcenie w liczbach” (link w odpowiedzi)."
+    - "Wskazano wartości dla 2024/2025: 17 wydziałów i 88 kierunków."
+    - "Wskazano wartości dla 2023/2024: 17 wydziałów i 81 kierunków."
+    - "Zaznaczono, że strona publikuje statystyki dla różnych lat (porównanie/archiwum)."
+  source_url: "https://www.cok.agh.edu.pl/ksztalcenie-w-liczbach"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie zestawienia statystyczne dotyczące studentów i absolwentów udostępnia COK w sekcji „Kształcenie w liczbach”?"
+  answer: "Sekcja „Kształcenie w liczbach” wskazuje, że COK udostępnia zestawienia takie jak **„Studenci według kierunków studiów (stan na 31.12.2024 r.)”** oraz **„Absolwenci według kierunków studiów”** (dla odpowiednich lat/statystyk). Oznacza to, że w ramach tej sekcji użytkownik może przejść do materiałów, które porządkują dane o studentach i absolwentach w podziale na kierunki (a więc są to dane przydatne do analizy struktury kształcenia w AGH oraz zmian rok do roku). Źródło: https://www.cok.agh.edu.pl/ksztalcenie-w-liczbach"
+  evaluation_criteria:
+    - "Wskazano, że źródłem jest strona COK „Kształcenie w liczbach” (link w odpowiedzi)."
+    - "Wymieniono zestawienie: „Studenci według kierunków studiów (stan na 31.12.2024 r.)”."
+    - "Wymieniono zestawienie: „Absolwenci według kierunków studiów”."
+    - "Wyjaśniono, że dane są w podziale na kierunki (co jest kluczowe dla interpretacji)."
+  source_url: "https://www.cok.agh.edu.pl/ksztalcenie-w-liczbach"
+  source_ref: "html_chunk_1"
+
+- question: "Czym jest Sekcja Rekrutacji w strukturze AGH (gdzie jest umiejscowiona organizacyjnie, kto nią kieruje, gdzie ma siedzibę i jak się z nią skontaktować)?"
+  answer: "Sekcja Rekrutacji (oznaczenie: RK-CR-r) jest jednostką w ramach Centrum Rekrutacji w Pionie Kształcenia AGH. Kierownikiem sekcji jest dr inż. Marian Skwarczek. Sekcja ma siedzibę w budynku U-2 (ul. Reymonta 7), I piętro, pokój 101. W materiałach Centrum Rekrutacji podano też kontakt do Sekcji Rekrutacji: tel. +48 12 617 36 84 oraz adresy e-mail pracowników (np. Katarzyna.Majewska@agh.edu.pl i Mikolaj.Krawczyk@agh.edu.pl). Źródła: https://skos.agh.edu.pl/jednostka/akademia-gorniczo-hutnicza-im-stanislawa-staszica-w-krakowie/pion-ksztalcenia/centrum-rekrutacji/sekcja-rekrutacji-812.html ; https://skos.agh.edu.pl/osoba/marian-skwarczek-5890.html ; https://cr.agh.edu.pl/struktura"
+  evaluation_criteria:
+    - "Wskazano nazwę jednostki: Sekcja Rekrutacji oraz jej oznaczenie (RK-CR-r)."
+    - "Wskazano jednostkę nadrzędną: Centrum Rekrutacji (Pion Kształcenia AGH)."
+    - "Podano kierownika sekcji: dr inż. Marian Skwarczek."
+    - "Podano lokalizację: budynek U-2, ul. Reymonta 7, I piętro, pokój 101."
+    - "Podano numer telefonu: +48 12 617 36 84."
+    - "Podano co najmniej jeden e-mail kontaktowy pracownika (np. Katarzyna.Majewska@agh.edu.pl lub Mikolaj.Krawczyk@agh.edu.pl)."
+  source_url: "https://skos.agh.edu.pl/jednostka/akademia-gorniczo-hutnicza-im-stanislawa-staszica-w-krakowie/pion-ksztalcenia/centrum-rekrutacji/sekcja-rekrutacji-812.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie osoby są przypisane do Sekcji Rekrutacji (jednostka 812) według systemu informacyjnego AGH?"
+  answer: "W wykazie osób przypisanych do Sekcji Rekrutacji (jednostka 812) wskazano łącznie 5 pracowników: mgr Małgorzata Barbara Cepuch, dr inż. Janusz Kozana, mgr Mikołaj Krawczyk, dr inż. Katarzyna Majewska oraz dr inż. Marian Skwarczek (kierownik sekcji). Źródła: https://skos.agh.edu.pl/search?jednostka=812 ; https://skos.agh.edu.pl/jednostka/akademia-gorniczo-hutnicza-im-stanislawa-staszica-w-krakowie/pion-ksztalcenia/centrum-rekrutacji/sekcja-rekrutacji-812.html"
+  evaluation_criteria:
+    - "W odpowiedzi podano, że wykaz dotyczy Sekcji Rekrutacji (jednostka 812)."
+    - "Wymieniono wszystkich 5 pracowników z listy: Cepuch Małgorzata Barbara (mgr), Kozana Janusz (dr inż.), Krawczyk Mikołaj (mgr), Majewska Katarzyna (dr inż.), Skwarczek Marian (dr inż.)."
+    - "Zaznaczono rolę kierownika sekcji dla Mariana Skwarczka."
+  source_url: "https://skos.agh.edu.pl/jednostka/akademia-gorniczo-hutnicza-im-stanislawa-staszica-w-krakowie/pion-ksztalcenia/centrum-rekrutacji/sekcja-rekrutacji-812.html"
+  source_ref: "html_chunk_1"
+
+- question: "Jak wyglądają Zasady rezerwacji akademika dla studentów AGH?"
+  answer: "Zasady rezerwacji miejsc w domach studenckich MS AGH dla studentów AGH (studia stacjonarne I i II stopnia) na rok akademicki 2025/2026 przewidują, że rezerwacji mogą dokonać wyłącznie aktualni studenci AGH, którzy wcześniej złożyli elektroniczny wniosek o przyznanie miejsca w systemie centralnego rozdziału miejsc: https://akademik.agh.edu.pl/ (rezerwacja wykonywana jest w Panelu Użytkownika: https://panel.dsnet.agh.edu.pl). Rezerwacja odbywa się w dwóch etapach. **Etap I (7–10.06.2025)**: obecni mieszkańcy MS AGH rezerwują elektronicznie aktualnie zajmowane miejsce; przy czym są wyłączenia/ograniczenia: brak rezerwacji obecnie zajmowanego pokoju w DS8 Stokrotka, DS18 Odyseja, DS19 Apollo; w DS2 Babilon niedostępne są piętra III–V; oraz część akademików jest przypisana do rezerwacji tylko dla studentów konkretnych wydziałów (np. DS4 Filutek tylko WEiP, DS5 Strumyk tylko WH, DS9 Omega tylko WMS, DS10 Hajduczek tylko WIMiR, DS11 Bonus tylko WZ, DS12 Promyk tylko WGGiOŚ, DS13 Straszny Dwór tylko WIMiR, DS14 Kapitol tylko WEAIiIB/WIEiT/WI, DS17 Arkadia tylko WGGiIŚ). Administracja może anulować rezerwację z Etapu I, jeśli jest jedyną rezerwacją w danym pokoju (żeby wskazać wolne pokoje dla studentów 1 roku); osoby, którym anulowano rezerwację, mogą ponownie rezerwować w Etapie II. Osoby, które zarezerwowały w Etapie I, mogą w Etapie II zmienić rezerwację, ale zmiana jest automatyczna i bez możliwości powrotu do poprzedniej rezerwacji. **Etap II (12–16.06.2025)**: studenci AGH rezerwują miejsca w pozostałych pokojach; nadal nie można rezerwować w DS8 Stokrotka, DS18 Odyseja i DS19 Apollo, a część DS ma ograniczenia wydziałowe (m.in. DS4 tylko WEiP, DS5 tylko WH, DS7 tylko WILiGZ, DS9 tylko WMS, DS10 tylko WIMiR, DS11 tylko WZ, DS12 tylko WGGiOŚ, DS13 tylko WIMiR, DS14 tylko WEAIiIB/WIEiT/WI, DS16 tylko WEAIiIB/WIEiT/WI, DS17 tylko WGGiIŚ). Etap II jest prowadzony według harmonogramu dziennego: 12.06 (DS10, DS Alfa, DS11), 13.06 (DS4, DS5, DS14), 14.06 (DS2, DS12, DS13, DS17), 15.06 (DS1, DS15, DS16), 16.06 (DS3, DS6, DS7, DS9); dokładne godziny startu dla poszczególnych DS są publikowane w Panelu Użytkownika. Rezerwacje są ważne do 01.10.2025 do godz. 12:00 (blokada kwaterowania) pod warunkiem otrzymania miejsca do 11.09.2025 oraz złożenia obowiązkowej deklaracji zakwaterowania w systemie. Po 13.09.2025 uruchamiana jest giełda zamian skierowań (przed zakwaterowaniem), umożliwiająca zmianę przydzielonego akademika — po skutecznej zmianie wcześniejsza rezerwacja jest anulowana. Jeśli ktoś zadeklaruje w systemie zakwaterowanie po blokadzie (po 01.10.2025 12:00), rezerwacja zachowuje ważność do wybranego przez studenta terminu przyjazdu. Szczególne potrzeby osób z niepełnosprawnościami w zakresie rezerwacji są traktowane priorytetowo; potrzeby weryfikuje Dział Dostępności AGH we współpracy z Działem Domów Studenckich MS (informacje: https://bon.agh.edu.pl). Administracja MS AGH zastrzega możliwość zmian zasad w razie szczególnych okoliczności — ewentualne aktualizacje mają być publikowane na stronie dokumentu. Źródło: https://akademik.agh.edu.pl/dokumenty/2025/zasady-rezerwacji-agh"
+  evaluation_criteria:
+    - "Wskazano, że rezerwacji dokonują wyłącznie aktualni studenci AGH studiów stacjonarnych I i II stopnia, którzy złożyli wcześniej e-wniosek w systemie https://akademik.agh.edu.pl/."
+    - "Wskazano, że rezerwacje wykonuje się przez Panel Użytkownika (panel.dsnet.agh.edu.pl)."
+    - "Opisano Etap I (7–10.06.2025) jako rezerwację aktualnie zajmowanego miejsca przez obecnych mieszkańców MS."
+    - "Podano wyłączenia Etapu I: DS8, DS18, DS19 oraz ograniczenie w DS2 (piętra III–V)."
+    - "Uwzględniono ograniczenia wydziałowe w Etapie I (co najmniej kilka przykładów: DS4/WEiP, DS5/WH, DS9/WMS, DS10/WIMiR, DS11/WZ, DS12/WGGiOŚ, DS14/WEAIiIB-WIEiT-WI, DS17/WGGiIŚ)."
+    - "Opisano możliwość anulowania rezerwacji z Etapu I, jeśli jest jedyną rezerwacją w pokoju (dla wolnych pokoi dla studentów 1 roku) oraz możliwość ponownej rezerwacji w Etapie II."
+    - "Wskazano, że zmiana rezerwacji w Etapie II jest nieodwracalna (brak powrotu do poprzedniej rezerwacji)."
+    - "Opisano Etap II (12–16.06.2025) jako rezerwację pozostałych pokoi oraz podano, że nadal niedostępne są DS8/DS18/DS19."
+    - "Podano harmonogram dzienny Etapu II (12–16.06.2025 z przypisaniem DS do dni)."
+    - "Podano warunki ważności rezerwacji do 01.10.2025 12:00: otrzymanie miejsca do 11.09.2025 i złożenie deklaracji zakwaterowania."
+    - "Uwzględniono uruchomienie giełdy zamian po 13.09.2025 oraz zasadę anulowania wcześniejszej rezerwacji po zmianie akademika."
+    - "Uwzględniono zasadę ważności rezerwacji dla osób deklarujących zakwaterowanie po blokadzie (do wybranego terminu przyjazdu)."
+    - "Uwzględniono priorytet dla osób z niepełnosprawnościami oraz rolę Działu Dostępności (bon.agh.edu.pl)."
+    - "Wspomniano o możliwości zmiany zasad w szczególnych okolicznościach i publikowaniu aktualizacji na stronie."
+  source_url: "https://akademik.agh.edu.pl/dokumenty/2025/zasady-rezerwacji-agh"
+  source_ref: "html_chunk_1"
+
+- question: "Czego dotyczy dokument „24-ims-ii-s” w Sylabusach AGH i jakie obszary programu studiów opisuje?"
+  answer: "Dokument „24-ims-ii-s” to publiczny opis programu studiów w systemie Sylabusy AGH (endpoint API), dotyczący kierunku oznaczonego skrótem „IMS” (II stopień, studia stacjonarne). Z publicznie zindeksowanych fragmentów wynika, że dokument zawiera co najmniej następujące sekcje: **Ogólna charakterystyka kierunku studiów i programu studiów**, **Ogólne informacje o programie studiów**, **Warunki rekrutacji na studia** oraz **Efekty kierunkowe**. W opisie programu podkreślono, że program uwzględnia potrzeby społeczno-gospodarcze związane z przygotowaniem absolwentów do określonych zadań zawodowych (szczegóły w treści dokumentu). Uwaga: pełna treść dokumentu jest blokowana (403), więc streszczenie powstało na podstawie publicznie widocznych fragmentów w indeksie wyszukiwarki. Źródło: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/24-ims-ii-s"
+  evaluation_criteria:
+    - "Wskazano, że dokument pochodzi z Sylabusów AGH i podano link do źródła."
+    - "Wskazano identyfikator dokumentu: 24-ims-ii-s."
+    - "Zaznaczono, że dotyczy programu studiów (IMS, II stopień, studia stacjonarne)."
+    - "Wymieniono sekcje, które dokument obejmuje: ogólna charakterystyka, ogólne informacje, warunki rekrutacji, efekty kierunkowe."
+    - "Uwzględniono informację o ukierunkowaniu programu na potrzeby społeczno-gospodarcze."
+    - "Zaznaczono ograniczenie dostępu (403) i że opis opiera się na zindeksowanych fragmentach."
+  source_url: "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/24-ims-ii-s"
+  source_ref: "html_chunk_1"
+
+- question: "Jakie elementy (rekrutacja i efekty uczenia się) są wskazane jako kluczowe w dokumencie programu „24-ims-ii-s”?"
+  answer: "W dokumencie programu „24-ims-ii-s” wyodrębniono osobne części dotyczące **warunków rekrutacji na studia** oraz **efektów kierunkowych** (efektów uczenia się przypisanych do kierunku). Oznacza to, że dokument — poza opisem ogólnym programu — zawiera zarówno informacje o tym, na jakich zasadach kandydaci mogą zostać przyjęci, jak i listę oczekiwanych rezultatów kształcenia (wiedza/umiejętności/kompetencje społeczne) dla absolwenta. Uwaga: ze względu na blokadę dostępu (403) nie da się w tym momencie przytoczyć pełnej listy warunków rekrutacji ani pełnego zestawu efektów; potwierdzona jest jednak obecność tych sekcji w strukturze dokumentu. Źródło: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/24-ims-ii-s"
+  evaluation_criteria:
+    - "Wskazano, że dokument zawiera sekcję warunków rekrutacji."
+    - "Wskazano, że dokument zawiera sekcję efektów kierunkowych."
+    - "Wyjaśniono, że efekty dotyczą rezultatów kształcenia (wiedza/umiejętności/kompetencje społeczne)."
+    - "Dodano link do źródła w treści odpowiedzi."
+    - "Zaznaczono ograniczenie dostępu (403), które uniemożliwia pełne streszczenie szczegółów."
+  source_url: "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/24-ims-ii-s"
+  source_ref: "html_chunk_1"
+
+- question: Jakie informacje pracodawca ma obowiązek przekazać pracownikowi w terminie 7 dni od dopuszczenia do pracy, a jakie
+    konsekwencje mogą wyniknąć z braku dostarczenia tych informacji?
+  answer: Pracodawca ma obowiązek przekazać pracownikowi informacje dotyczące m.in. norm czasu pracy, wymiaru czasu pracy,
+    przysługujących przerw, zasad pracy w godzinach nadliczbowych, zasad przechodzenia ze zmiany na zmianę oraz prawa do szkoleń.
+    Brak dostarczenia tych informacji w terminie 7 dni może prowadzić do niejasności w zakresie obowiązków pracownika, co
+    może skutkować problemami w organizacji pracy oraz potencjalnymi roszczeniami ze strony pracownika.
+  evaluation_criteria:
+  - Wymieniono co najmniej pięć informacji, które pracodawca ma obowiązek przekazać.
+  - Zidentyfikowano konsekwencje braku dostarczenia informacji, takie jak niejasności w obowiązkach.
+  - Podano termin 7 dni jako czas na przekazanie informacji.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_5
+- question: Jakie jest stanowisko dr inż. Joanny Barniak w Akademii Górniczo-Hutniczej?
+  answer: Dr inż. Joanna Barniak jest adiunktem w Katedrze Geologii Ogólnej i Geoturystyki na Wydziale Geologii, Geofizyki
+    i Ochrony Środowiska Akademii Górniczo-Hutniczej im. Stanisława Staszica w Krakowie.
+  evaluation_criteria:
+  - W odpowiedzi podano pełne imię i nazwisko dr inż. Joanny Barniak.
+  - Wskazano, że Joanna Barniak jest adiunktem.
+  - 'Podano nazwę jednostki: Katedra Geologii Ogólnej i Geoturystyki.'
+  - 'Wymieniono wydział: Wydział Geologii, Geofizyki i Ochrony Środowiska.'
+  - 'Zawarto pełną nazwę uczelni: Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie.'
+  source_url: https://skos.agh.edu.pl/osoba/joanna-barniak-7380.html
+  source_ref: html_chunk_1
+- question: Jakie kroki należy podjąć, aby wziąć udział w drugim cyklu rekrutacyjnym na ten sam kierunek, jeśli nie zakwalifikowano
+    mnie w pierwszym cyklu?
+  answer: Aby wziąć udział w drugim cyklu rekrutacyjnym na ten sam kierunek, należy ponownie złożyć i opłacić deklarację kierunku
+    oraz przesłać wszystkie wymagane dokumenty. Jest to konieczne, ponieważ proces rekrutacji wymaga złożenia aplikacji na
+    nowo, nawet jeśli kandydat ubiega się o ten sam kierunek, co w pierwszym cyklu.
+  evaluation_criteria:
+  - Wskazano konieczność ponownego złożenia deklaracji kierunku.
+  - Podano, że należy opłacić deklarację.
+  - Wymieniono konieczność przesłania wszystkich wymaganych dokumentów.
+  source_url: https://rekrutacja.agh.edu.pl/#kalendarz-rekrutacji-ii-stopien
+  source_ref: html_chunk_7
+- question: Jakie są konsekwencje dla kandydata, jeśli nie dokona wpisu na studia w terminach określonych w Kalendarzu Rekrutacji?
+  answer: Jeżeli kandydat nie dokona wpisu na studia w terminach określonych w Kalendarzu Rekrutacji, oznacza to rezygnację
+    z rekrutacji na zadeklarowany kierunek. W takim przypadku kandydat traci możliwość ubiegania się o przyjęcie na ten kierunek
+    w danym cyklu rekrutacyjnym.
+  evaluation_criteria:
+  - Wskazano, że brak dokonania wpisu oznacza rezygnację z rekrutacji.
+  - Podano, że konsekwencją jest utrata możliwości ubiegania się o przyjęcie na zadeklarowany kierunek.
+  - Zaznaczono, że dotyczy to danego cyklu rekrutacyjnego.
+  source_url: https://rekrutacja.agh.edu.pl/#kalendarz-rekrutacji-ii-stopien
+  source_ref: html_chunk_3
+- question: Jakie są wymagania dotyczące tytułu dla kandydatów ubiegających się o studia drugiego stopnia na kierunki kończące
+    się tytułem magistra inżyniera?
+  answer: Kandydat ubiegający się o przyjęcie na studia drugiego stopnia, które kończą się uzyskaniem tytułu zawodowego magistra
+    inżyniera, musi posiadać tytuł inżyniera, magistra inżyniera lub tytuł równoważny. W przypadku braku wymaganego tytułu
+    inżyniera, możliwe jest uzupełnienie brakujących kompetencji inżynierskich w oparciu o czterosemestralny program studiów
+    zatwierdzony przez Senat.
+  evaluation_criteria:
+  - 'Wskazano wymagany tytuł: inżynier, magister inżynier lub równoważny.'
+  - Podano możliwość uzupełnienia kompetencji inżynierskich.
+  - Wymieniono warunek zatwierdzenia programu studiów przez Senat.
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_3
+- question: Jakie są kompetencje Dyrektora Miasteczka w zakresie zarządzania umowami najmu lub dzierżawy budynków i urządzeń
+    Miasteczka oraz jakie warunki muszą być spełnione przed ich zawarciem?
+  answer: Dyrektor Miasteczka ma kompetencje do zawierania umów najmu lub dzierżawy części budynków i urządzeń Miasteczka,
+    jednak musi to odbywać się na podstawie pełnomocnictwa udzielonego przez Rektora oraz po uzyskaniu akceptacji Prorektora
+    ds. Ogólnych. Dodatkowo, Dyrektor może podejmować decyzje dotyczące zmiany dotychczasowego przeznaczenia lokali Miasteczka,
+    które nie wymagają zawarcia umowy najmu lub dzierżawy.
+  evaluation_criteria:
+  - Wymieniono kompetencje Dyrektora Miasteczka dotyczące umów najmu lub dzierżawy.
+  - Podano warunki uzyskania akceptacji Prorektora ds. Ogólnych.
+  - Wskazano, że Dyrektor działa na podstawie pełnomocnictwa udzielonego przez Rektora.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_3
+- question: Jakie są różnice w opłatach za zakwaterowanie w domach studenckich Miasteczka Studenckiego AGH dla studentów AGH
+    i studentów innych uczelni?
+  answer: Studenci i doktoranci AGH płacą 580,00 zł za zakwaterowanie w standardzie Komfort+ oraz 490,00 zł w standardzie
+    Podstawowym. Natomiast studenci i doktoranci innych uczelni płacą odpowiednio 640,00 zł i 560,00 zł. Różnica w opłatach
+    wynosi 60,00 zł w standardzie Komfort+ oraz 70,00 zł w standardzie Podstawowym, co wskazuje na preferencyjne stawki dla
+    studentów AGH.
+  evaluation_criteria:
+  - W odpowiedzi podano konkretne kwoty opłat dla studentów AGH i innych uczelni.
+  - Wskazano różnice w opłatach dla obu grup studentów.
+  - Zawarto informacje o standardach zakwaterowania i ich cenach.
+  source_url: https://www.miasteczko.agh.edu.pl/strefa-mieszkanca/cennik.html
+  source_ref: html_chunk_1
+- question: Jakie są konsekwencje dla studenta, jeśli nie powiadomi Dziekana Wydziału o zmianach danych osobowych w wymaganym
+    terminie?
+  answer: W przypadku niewywiązania się z obowiązku powiadomienia Dziekana Wydziału o wszelkich zmianach dotyczących danych
+    osobowych w terminie 7 dni, wszelkie negatywne konsekwencje ponosi student. Oznacza to, że student może napotkać trudności
+    w uzyskaniu świadczeń, które są uzależnione od aktualnych danych osobowych, co może wpłynąć na jego sytuację materialną
+    oraz dostęp do różnych form wsparcia.
+  evaluation_criteria:
+  - Wskazano obowiązek powiadomienia Dziekana Wydziału o zmianach danych osobowych.
+  - Podano termin 7 dni na powiadomienie.
+  - Wskazano, że konsekwencje ponosi student.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_8
+- question: Jakie kierunki studiów magisterskich inżynierskich II stopnia są oferowane na Wydziale Inżynierii Lądowej i Gospodarki
+    Zasobami w roku akademickim 2025/2026?
+  answer: 'W roku akademickim 2025/2026 na Wydziale Inżynierii Lądowej i Gospodarki Zasobami oferowane są następujące kierunki
+    studiów magisterskich inżynierskich II stopnia w trybie stacjonarnym: Budownictwo, Inżynieria Bezpieczeństwa, Inżynieria
+    Górnicza, Inżynieria i Zarządzanie Procesami Przemysłowymi, Inżynieria Kształtowania Środowiska, Raw Materials Value Chain
+    oraz Rewitalizacja Terenów Zdegradowanych.'
+  evaluation_criteria:
+  - 'Wymieniono wszystkie kierunki studiów: Budownictwo, Inżynieria Bezpieczeństwa, Inżynieria Górnicza, Inżynieria i Zarządzanie
+    Procesami Przemysłowymi, Inżynieria Kształtowania Środowiska, Raw Materials Value Chain, Rewitalizacja Terenów Zdegradowanych.'
+  - Określono, że studia są na poziomie magisterskim inżynierskim II stopnia.
+  - Podano, że studia są w trybie stacjonarnym.
+  - Wskazano rok akademicki 2025/2026.
+  source_url: https://sylabusy.agh.edu.pl/pl/1/2/21/1/5/2
+  source_ref: html_chunk_1
+- question: Jakie są obowiązki pracodawcy wobec nowo zatrudnionego pracownika przed dopuszczeniem go do pracy, a jakie są
+    obowiązki pracownika w tym samym kontekście?
+  answer: Pracodawca ma obowiązek skierować nowo zatrudnionego pracownika na wstępne badania lekarskie (z wyjątkiem sytuacji
+    wskazanych w Kodeksie pracy), doręczyć mu umowę o pracę, zapoznać go z Regulaminem pracy, przeszkolić w zakresie BHP oraz
+    poinformować o ryzyku zawodowym. Dodatkowo, pracodawca musi zaopatrzyć pracownika w środki ochrony indywidualnej oraz
+    odzież roboczą. Z kolei nowo zatrudniony pracownik jest zobowiązany dostarczyć orzeczenie lekarskie, odbyć szkolenie wstępne
+    w zakresie BHP, zapoznać się z ryzykiem zawodowym oraz potwierdzić na piśmie dopełnienie tych obowiązków.
+  evaluation_criteria:
+  - 'Wymieniono obowiązki pracodawcy: skierowanie na badania, doręczenie umowy, zapoznanie z regulaminem, szkolenie BHP, informacja
+    o ryzyku zawodowym, zaopatrzenie w środki ochrony.'
+  - 'Wymieniono obowiązki pracownika: dostarczenie orzeczenia lekarskiego, odbycie szkolenia BHP, zapoznanie się z ryzykiem
+    zawodowym, potwierdzenie na piśmie.'
+  - Zidentyfikowano wyjątek dotyczący skierowania na badania lekarskie.
+  - Odpowiedź zawiera szczegółowe informacje dotyczące obu stron umowy o pracę.
+  - Odpowiedź jest zgodna z przepisami Kodeksu pracy oraz regulaminem AGH.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_5
+- question: Jakie są obowiązki pracownika w zakresie zapoznawania się z dokumentami i komunikacją w AGH, a także jakie konsekwencje
+    mogą wyniknąć z ich niedopełnienia?
+  answer: Pracownik AGH zobowiązany jest do zapoznawania się z pocztą mailową minimum raz dziennie, z wyłączeniem dni wolnych
+    od pracy. Dodatkowo, powinien regularnie przeglądać wewnętrzne dokumenty, takie jak zarządzenia, pisma okólne i komunikaty
+    publikowane na stronie internetowej Uczelni. Niedopełnienie tych obowiązków może prowadzić do nieznajomości istotnych
+    informacji dotyczących pracy, co może skutkować błędami w wykonywaniu obowiązków służbowych oraz potencjalnymi konsekwencjami
+    dyscyplinarnymi.
+  evaluation_criteria:
+  - W odpowiedzi wskazano obowiązek zapoznawania się z pocztą mailową minimum raz dziennie.
+  - Wymieniono obowiązek przeglądania wewnętrznych dokumentów, takich jak zarządzenia i komunikaty.
+  - Zawarto konsekwencje niedopełnienia tych obowiązków, takie jak błędy w pracy i potencjalne konsekwencje dyscyplinarne.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/r_pracy/Regulamin_Pracy_AGH_-_Zalacznik_1_do_Zarzadzenia_51_2025_Rektora.pdf
+  source_ref: pdf_page_6
+- question: Jakie są daty obowiązywania regulaminu korzystania z systemu kontroli wjazdu na teren AGH oraz cennika opłat,
+    i jakie są konsekwencje ich przestrzegania?
+  answer: Regulamin korzystania z systemu kontroli wjazdu na teren AGH obowiązuje od 15 września 2025 roku. Cennik opłat zaczyna
+    obowiązywać od 1 października 2025 roku i będzie ważny do 31 marca 2026 roku. Przestrzeganie tych dat jest kluczowe, ponieważ
+    po ich upływie mogą wystąpić konsekwencje w postaci braku dostępu do systemu kontroli wjazdu oraz naliczania opłat według
+    nowych stawek, które mogą być wyższe lub inne niż te obowiązujące w poprzednim okresie.
+  evaluation_criteria:
+  - 'W odpowiedzi podano datę obowiązywania regulaminu: 15 września 2025 roku.'
+  - 'W odpowiedzi podano daty obowiązywania cennika: od 1 października 2025 do 31 marca 2026 roku.'
+  - Wskazano konsekwencje braku przestrzegania dat regulaminu i cennika.
+  source_url: https://www.agh.edu.pl/o-agh/dokumenty/inne/system-kontroli-wjazdu-na-teren-agh
+  source_ref: html_chunk_1
+- question: Jakie elementy programu studiów są wymienione w spisie treści, które mogą być istotne dla przyszłych studentów
+    w kontekście rekrutacji?
+  answer: W spisie treści wymienione są kluczowe elementy programu studiów, które mogą być istotne dla przyszłych studentów,
+    takie jak 'Warunki rekrutacji na studia' oraz 'Ogólne informacje o programie studiów'. Te sekcje mogą dostarczyć niezbędnych
+    informacji na temat wymagań oraz ogólnych zasad dotyczących przyjęcia na studia, co jest kluczowe dla kandydatów planujących
+    aplikację.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono sekcję 'Warunki rekrutacji na studia'.
+  - W odpowiedzi wymieniono sekcję 'Ogólne informacje o programie studiów'.
+  - Odpowiedź odnosi się do potrzeb przyszłych studentów w kontekście rekrutacji.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_2
+- question: Jakie są główne cele kształcenia na kierunku Metalurgia na AGH i jakie umiejętności mają być rozwijane u studentów?
+  answer: Główne cele kształcenia na kierunku Metalurgia na AGH obejmują przygotowanie magistrów inżynierów do przeprowadzenia
+    kompleksowej dekarbonizacji oraz transformacji energetycznej hutnictwa żelaza i stali. Program studiów ma na celu rozwijanie
+    wiedzy i umiejętności z zakresu klasycznych i zaawansowanych technologii wytwarzania żelaza, stali i innych stopów metali,
+    co pozwoli na łatwe znalezienie zatrudnienia w krajowym oraz europejskim i światowym przemyśle metalurgicznym.
+  evaluation_criteria:
+  - W odpowiedzi wskazano na cel kształcenia w zakresie dekarbonizacji i transformacji energetycznej.
+  - Wymieniono umiejętności związane z klasycznymi i zaawansowanymi technologiami wytwarzania metali.
+  - Podano, że program studiów odpowiada na potrzeby rynku pracy w przemyśle metalurgicznym.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_3
+- question: Jakie są możliwości zatrudnienia dla absolwentów kierunku Metalurgia na AGH oraz jakie wskaźniki zatrudnienia
+    są związane z tym kierunkiem?
+  answer: Absolwenci kierunku Metalurgia na AGH mają możliwość pracy w przemyśle metalurgicznym oraz branżach pokrewnych.
+    Obecnie w Polsce działa kilkanaście dużych i kilkadziesiąt mniejszych firm metalurgicznych, w których zatrudnionych jest
+    około 100 tys. pracowników. Z analizy raportów rocznych Centrum Karier AGH wynika, że kierunek Metalurgia posiada jeden
+    z najwyższych wskaźników zatrudnienia w pracy o profilu zgodnym z kierunkiem kształcenia, z ponad 90% absolwentów pracujących
+    w zawodach zgodnych lub częściowo zgodnych z wykształceniem, przy czym 75% z nich podjęło pracę przed obroną.
+  evaluation_criteria:
+  - W odpowiedzi wymieniono możliwości zatrudnienia w przemyśle metalurgicznym oraz branżach pokrewnych.
+  - Podano liczbę zatrudnionych pracowników w branży metalurgicznej w Polsce (około 100 tys.).
+  - Wskazano, że ponad 90% absolwentów kierunku Metalurgia znajduje pracę zgodną z wykształceniem.
+  - Zawarto informację, że 75% zatrudnionych absolwentów podjęło pracę przed obroną.
+  - Odpowiedź odnosi się do analizy raportów rocznych Centrum Karier AGH.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_5
+- question: Jakie są wymagania dotyczące kompetencji kandydatów ubiegających się o przyjęcie na studia drugiego stopnia na
+    kierunku Metalurgia?
+  answer: 'Kandydat ubiegający się o przyjęcie na studia drugiego stopnia na kierunku Metalurgia musi posiadać tytuł inżyniera
+    oraz kompetencje obejmujące: wiedzę z zakresu matematyki, fizyki i chemii, umożliwiającą zrozumienie podstaw metalurgii
+    oraz formułowanie i rozwiązywanie prostych zadań projektowych; wiedzę i umiejętności z zakresu chemii fizycznej, mechaniki
+    i techniki cieplnej, umożliwiające pomiar, analizę, symulację i projektowanie prostych procesów metalurgicznych; wiedzę
+    z zakresu metalurgii wydobywczej, umożliwiającą analizę i projektowanie wybranych linii technologicznych produkcji stali;
+    umiejętności wykorzystania metod analitycznych, symulacyjnych i eksperymentalnych do formułowania i rozwiązywania zadań
+    inżynierskich; oraz umiejętności w zakresie interpretacji, prezentacji i dokumentacji wyników eksperymentu oraz wyników
+    zadania projektowego.'
+  evaluation_criteria:
+  - Wymieniono tytuł inżyniera jako wymagany warunek.
+  - Podano pięć obszarów wiedzy i umiejętności wymaganych od kandydata.
+  - 'Wymieniono konkretne dziedziny wiedzy: matematyka, fizyka, chemia, chemia fizyczna, mechanika, technika cieplna, metalurgia
+    wydobywcza.'
+  - Zawarto informacje o umiejętnościach analitycznych, symulacyjnych i eksperymentalnych.
+  - Wskazano na umiejętności interpretacji i dokumentacji wyników.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-met-iii-s-1
+  source_ref: pdf_page_6
+- question: Jakie są główne cele i priorytety w zakresie kształcenia na kierunku Mikroelektronika w Technice i Medycynie na
+    AGH, oraz jakie działania są planowane w celu ich realizacji?
+  answer: 'Główne cele i priorytety w zakresie kształcenia na kierunku Mikroelektronika w Technice i Medycynie na AGH obejmują
+    zapewnienie wysokiej jakości procesu kształcenia, co jest zgodne z Misją AGH oraz Strategią Rozwoju AGH. Planowane działania
+    w celu realizacji tych celów to: wprowadzanie przedmiotów prowadzonych w językach obcych, w szczególności angielskim,
+    oraz tworzenie kierunków studiów prowadzonych w językach obcych. Dodatkowo, utworzenie tego kierunku jest elementem strategii
+    rozwoju wydziału Elektrotechniki, Automatyki i Inżynierii Biomedycznej na lata 2013-2016, która zakłada rozbudowę oferty
+    dydaktycznej i wzrost umiędzynarodowienia kształcenia.'
+  evaluation_criteria:
+  - W odpowiedzi wskazano na wysoką jakość procesu kształcenia jako cel AGH.
+  - Wymieniono planowane działania, takie jak wprowadzanie przedmiotów w językach obcych.
+  - Podano, że utworzenie kierunku jest częścią strategii rozwoju wydziału na lata 2013-2016.
+  - Zaznaczono znaczenie umiędzynarodowienia kształcenia w kontekście rozwoju wydziału.
+  source_url: https://sylabusy.agh.edu.pl/public/api/education-program-document/show/25-mwt-iii-s
+  source_ref: pdf_page_3
+- question: Jakie są główne elementy regulaminu studiów wyższych na AGH, które określają prawa i obowiązki studentów?
+  answer: Regulamin studiów wyższych na AGH określa organizację studiów oraz związane z nimi prawa i obowiązki studentów.
+    Obowiązuje on wszystkich studentów, pracowników Uczelni, w tym nauczycieli akademickich oraz inne osoby prowadzące zajęcia
+    ze studentami. W regulaminie zawarte są również definicje dotyczące efektów uczenia się, form studiów, modułów zajęć oraz
+    planów studiów.
+  evaluation_criteria:
+  - 'W odpowiedzi wymieniono główne elementy regulaminu: organizacja studiów, prawa i obowiązki studentów.'
+  - Podano, że regulamin obowiązuje wszystkich studentów i pracowników Uczelni.
+  - Wskazano na definicje dotyczące efektów uczenia się, form studiów, modułów zajęć oraz planów studiów.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_2
+- question: Jakie są różnice między profilem ogólnoakademickim a profilem praktycznym w kontekście punktów ECTS wymaganych
+    do ukończenia studiów?
+  answer: Profil ogólnoakademicki to taki, na którym ponad połowa liczby punktów ECTS wymagana do ukończenia studiów jest
+    przypisana zajęciom związanym z działalnością naukową w dyscyplinie, do której przyporządkowany jest kierunek studiów.
+    Natomiast profil praktyczny to profil, na którym ponad połowa liczby punktów ECTS jest przypisana zajęciom kształtującym
+    umiejętności praktyczne.
+  evaluation_criteria:
+  - W odpowiedzi wyjaśniono różnicę między profilem ogólnoakademickim a praktycznym.
+  - Wskazano, że w profilu ogólnoakademickim ponad połowa punktów ECTS dotyczy działalności naukowej.
+  - Wskazano, że w profilu praktycznym ponad połowa punktów ECTS dotyczy umiejętności praktycznych.
+  source_url: https://www.agh.edu.pl/home/ckim/dokumenty/regulaminy/Regulamin_studiow_AGH_2020_tekst_ujednolicony_2020_09.pdf
+  source_ref: pdf_page_3
+- question: Jakie są opłaty za zakwaterowanie w domach studenckich Miasteczka Studenckiego AGH dla studentów i doktorantów
+    AGH w standardzie Komfort+?
+  answer: Opłata za zakwaterowanie w domach studenckich Miasteczka Studenckiego AGH w standardzie Komfort+ dla studentów i
+    doktorantów AGH wynosi 580,00 zł miesięcznie. Dodatkowo, za każde zakwaterowanie oraz przekwaterowanie pobierana jest
+    dodatkowa opłata w wysokości 25 zł (netto).
+  evaluation_criteria:
+  - Podano wysokość opłaty miesięcznej 580,00 zł dla studentów i doktorantów AGH.
+  - Wymieniono dodatkową opłatę za zakwaterowanie i przekwaterowanie w wysokości 25 zł.
+  - Określono, że cennik obowiązuje od 1 marca 2025 roku.
+  source_url: https://www.miasteczko.agh.edu.pl/strefa-mieszkanca/cennik.html
+  source_ref: html_chunk_1
+- question: Jakie obiekty wchodzą w skład Miasteczka Studenckiego AGH i jakie są ich funkcje?
+  answer: W skład Miasteczka Studenckiego AGH wchodzą obiekty stanowiące własność Uczelni, takie jak domy studenckie oraz
+    obiekty pomocnicze i usługowe, boiska sportowe, obiekty rekreacyjne, ciągi i obiekty komunikacyjne, a także infrastruktura
+    techniczna. Ich podstawowym celem jest utrzymanie i udostępnianie miejsc do zamieszkania studentów AGH oraz innych szkół
+    wyższych w Krakowie, a także zaspokajanie potrzeb mieszkańców Miasteczka w zakresie kultury, sportu i rekreacji.
+  evaluation_criteria:
+  - 'Wymieniono obiekty wchodzące w skład Miasteczka: domy studenckie, obiekty pomocnicze, boiska sportowe, obiekty rekreacyjne,
+    ciągi komunikacyjne, infrastruktura techniczna.'
+  - 'Określono podstawowy cel działalności Miasteczka: utrzymanie i udostępnianie miejsc do zamieszkania.'
+  - Wskazano dodatkowe zadania Miasteczka związane z kulturą, sportem i rekreacją.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_1
+- question: Jakie są główne zadania Rady Miasteczka Studenckiego AGH w zakresie zarządzania Miasteczkiem?
+  answer: 'Rada Miasteczka Studenckiego AGH ma kilka kluczowych zadań, w tym: 1) wyrażanie opinii dotyczących rocznych i perspektywicznych
+    planów rzeczowo-finansowych Miasteczka, w tym planów remontowego i inwestycyjnego; 2) wyrażanie opinii dotyczących sprawozdań
+    z działalności Miasteczka; 3) wyrażanie opinii dotyczących zasad obliczania i zmiany wysokości opłat za zamieszkanie;
+    4) wyrażanie opinii dotyczącej polityki Uczelni w zakresie rozdziału miejsc w domach studenckich; 5) wyrażanie opinii
+    dotyczącej zasad polityki Uczelni w zakresie przekazania części infrastruktury Miasteczka w najem lub dzierżawę; 6) wyrażanie
+    opinii w sprawach skierowanych do zaopiniowania przez Rektora.'
+  evaluation_criteria:
+  - Wymieniono wszystkie główne zadania Rady Miasteczka Studenckiego AGH.
+  - Podano konkretne obszary, w których Rada wyraża opinie.
+  - Odpowiedź odnosi się bezpośrednio do zadań Rady opisanych w dokumencie.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_2
+- question: Jakie są kompetencje Dyrektora Miasteczka w zakresie zarządzania budynkami i urządzeniami Miasteczka?
+  answer: 'Dyrektor Miasteczka odpowiada za całość funkcjonowania Miasteczka, a w szczególności do jego kompetencji należy:
+    organizacja i nadzór nad realizacją podstawowych zadań Miasteczka, nadzór i koordynacja w zakresie funkcjonowania jednostek
+    organizacyjnych Miasteczka, przedkładanie Radzie Miasteczka Studenckiego AGH wniosków w sprawach należących do jej kompetencji,
+    wdrażanie ustaleń podejmowanych przez Radę Miasteczka oraz nadzór nad ich realizacją, a także racjonalne i zgodne z prawem
+    dysponowanie środkami finansowymi wynikającymi z budżetu Miasteczka. Dyrektor ma również uprawnienia do zawierania umów
+    najmu lub dzierżawy części budynków i urządzeń Miasteczka po uzyskaniu akceptacji Prorektora ds. Ogólnych oraz podejmowania
+    decyzji dotyczących zmiany dotychczasowego przeznaczenia lokali Miasteczka, które nie wymagają zawarcia umowy najmu lub
+    dzierżawy.'
+  evaluation_criteria:
+  - Wymieniono główne kompetencje Dyrektora Miasteczka, takie jak organizacja i nadzór nad zadaniami.
+  - Podano, że Dyrektor przedkłada wnioski Radzie Miasteczka Studenckiego AGH.
+  - Wskazano na racjonalne dysponowanie środkami finansowymi z budżetu Miasteczka.
+  - Zawarto informacje o uprawnieniach do zawierania umów najmu lub dzierżawy.
+  - Wymieniono kompetencje dotyczące zmiany przeznaczenia lokali Miasteczka.
+  source_url: https://www.miasteczko.agh.edu.pl/modules/DownloadManager/download.php?alias=regulamin-miasteczka
+  source_ref: pdf_page_3
+- question: Jakie są terminy egzaminów wstępnych na kierunek Automatyka i Robotyka w rekrutacji na studia II stopnia w roku
+    akademickim 2025/2026?
+  answer: 'Terminy egzaminów wstępnych na kierunek Automatyka i Robotyka w rekrutacji na studia II stopnia w roku akademickim
+    2025/2026 to: 6 lutego o godzinie 8:00 oraz 13 lutego o godzinie 8:00.'
+  evaluation_criteria:
+  - 'W odpowiedzi podano datę pierwszego egzaminu: 6 lutego.'
+  - 'W odpowiedzi podano godzinę pierwszego egzaminu: 8:00.'
+  - 'W odpowiedzi podano datę drugiego egzaminu: 13 lutego.'
+  - 'W odpowiedzi podano godzinę drugiego egzaminu: 8:00.'
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_1
+- question: Jakie są terminy egzaminów dla kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym na rok akademicki
+    2025/2026?
+  answer: Dla kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym na rok akademicki 2025/2026 egzaminy odbędą
+    się w dniach 6 lutego o godzinie 10:00 oraz 13 lutego o godzinie 10:00.
+  evaluation_criteria:
+  - 'W odpowiedzi podano dwa terminy egzaminów: 6 lutego oraz 13 lutego.'
+  - 'Wskazano godzinę egzaminów: 10:00.'
+  - Określono, że egzamin dotyczy kierunku 'Zarządzanie i Inżynieria Produkcji' w trybie stacjonarnym.
+  source_url: https://rekrutacja.agh.edu.pl/egzaminy/
+  source_ref: html_chunk_2
